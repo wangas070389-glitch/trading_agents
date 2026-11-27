@@ -1,8 +1,8 @@
 # Strategy 25 Live Status Report
 
-**Last Run:** 2026-11-20 22:09:16
-**Total Capital:** $201,234.07 MXN
-**Cash Balance:** $201,234.07 MXN
+**Last Run:** 2026-11-27 22:54:34
+**Total Capital:** $201,487.04 MXN
+**Cash Balance:** $201,487.04 MXN
 
 ## Current Holdings
 

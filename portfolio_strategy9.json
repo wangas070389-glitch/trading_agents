@@ -3,18 +3,18 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 199916.02,
   "nav": 182199.53,
-  "total_capital": 159749.89,
-  "cash_balance": 17437.84,
+  "total_capital": 167977.18,
+  "cash_balance": 24615.25,
   "holdings_value": 0.0,
   "net_trading_profit": -17716.49,
   "net_trading_return_pct": -8.86,
   "holdings": [
     {
-      "ticker": "GLD",
-      "shares": 23,
-      "buy_price": 6179.321369600017,
-      "last_price": 6187.480443554232
+      "ticker": "SPY",
+      "shares": 10,
+      "buy_price": 14294.737372756354,
+      "last_price": 14294.737372756354
     }
   ],
-  "last_updated": "2026-11-20 22:08:45"
+  "last_updated": "2026-11-27 22:54:04"
 }

@@ -551,4 +551,7 @@
 | 2026-11-20 | SPY | SELL | 10.0000 | $13202.0867 | $382.86 | $131,638.01 | Regime shifted out of Bull mode |
 | 2026-11-20 | GLD | BUY | 23.0000 | $6179.3214 | $412.16 | $-142,536.55 | Bear regime allocation |
 | 2026-11-20 | BONDIA | INTEREST | 1.0000 | $0.0254 | $0.00 | $0.03 | Accrued interest on sweep balance |
+| 2026-11-27 | BONDIA | INTEREST | 1.0000 | $21.9211 | $0.00 | $21.92 | Accrued interest on sweep balance |
+| 2026-11-27 | GLD | SELL | 23.0000 | $6563.2690 | $437.77 | $150,517.42 | Regime shifted out of Bear mode |
+| 2026-11-27 | SPY | BUY | 10.0000 | $14294.7374 | $414.55 | $-143,361.92 | Bull regime allocation |
 ---

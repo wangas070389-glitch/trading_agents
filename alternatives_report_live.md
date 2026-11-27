@@ -1,20 +1,20 @@
 # Isolated Alternative Assets Strategy Execution Report
-**Execution Date:** 2026-11-20 | **Strategy Version:** Alternative Assets Isolated V1
+**Execution Date:** 2026-11-27 | **Strategy Version:** Alternative Assets Isolated V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $1,890,098.45 USD
-* **Total Cash Balance:** $1,529,303.51 USD
-* **Equity Exposure:** 19.1%
+* **Total Portfolio NAV:** $1,932,444.00 USD
+* **Total Cash Balance:** $1,571,383.15 USD
+* **Equity Exposure:** 18.7%
 * **Active Holdings Count:** 5 of 5 positions
 
 ## 2. Current Holdings
 | Ticker | Type | Shares Held | Avg Cost | Last Price | Market Value | Target Weight |
 | :--- | :---: | :---: | :---: | :---: | ---: | :---: |
-| **DBA** | COMMODITY | 733.0000 | $27.5278 | $26.1500 | $19,167.95 | 20.0% |
-| **USO** | COMMODITY | 164.0000 | $122.7500 | $139.6300 | $22,899.32 | 20.0% |
-| **USDJPY=X** | FOREX | 414.0000 | $159.4500 | $158.5120 | $65,623.97 | 15.0% |
-| **GBPUSD=X** | FOREX | 90983.0000 | $1.3370 | $1.3082 | $119,022.27 | 15.0% |
-| **EURUSD=X** | FOREX | 122175.0000 | $1.1446 | $1.0975 | $134,081.44 | 15.0% |
+| **DBA** | COMMODITY | 733.0000 | $27.5278 | $26.7500 | $19,607.75 | 20.0% |
+| **USO** | COMMODITY | 164.0000 | $122.7500 | $137.7700 | $22,594.28 | 20.0% |
+| **USDJPY=X** | FOREX | 414.0000 | $159.4500 | $159.5150 | $66,039.21 | 15.0% |
+| **GBPUSD=X** | FOREX | 90983.0000 | $1.3370 | $1.3099 | $119,178.17 | 15.0% |
+| **EURUSD=X** | FOREX | 122175.0000 | $1.1446 | $1.0939 | $133,641.43 | 15.0% |
 
 ## 3. Today's Execution Logs
 * No actions required today. Positions match target indicator profiles.
@@ -22,13 +22,13 @@
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
 | Ticker | Asset Type | Signal | Price | Indicator Diagnostics | Evaluation Reason |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **BTC-USD** | CRYPTO | SELL | $58,944.6406 | SMA 200: $72,532.30, MACD: -4783.4501, Signal: -3692.0236 | MACD cross down or bearish trend break |
-| **ETH-USD** | CRYPTO | SELL | $1,616.3199 | SMA 200: $2,128.80, MACD: -169.5297, Signal: -139.3500 | MACD cross down or bearish trend break |
-| **GLD** | COMMODITY | SELL | $322.8700 | SMA 100: $383.06, Donchian High: $380.18, Donchian Low: $335.05 | Breakout below 10-day low or bearish trend break |
-| **SLV** | COMMODITY | SELL | $36.9700 | SMA 100: $53.73, Donchian High: $49.25, Donchian Low: $39.59 | Breakout below 10-day low or bearish trend break |
-| **USO** | COMMODITY | SELL | $139.6300 | SMA 100: $139.64, Donchian High: $171.82, Donchian Low: $135.01 | Breakout below 10-day low or bearish trend break |
-| **DBA** | COMMODITY | SELL | $26.1500 | SMA 100: $27.88, Donchian High: $27.98, Donchian Low: $25.94 | Breakout below 10-day low or bearish trend break |
-| **EURUSD=X** | FOREX | HOLD | $1.0975 | RSI: 28.3, Lower BB: $1.0944, Upper BB: $1.1309 | No extreme volatility or RSI signals |
-| **GBPUSD=X** | FOREX | BUY | $1.3082 | RSI: 31.4, Lower BB: $1.3098, Upper BB: $1.3541 | Oversold (RSI=31.4) at lower Bollinger Band |
-| **USDMXN=X** | FOREX | SELL | $19.1640 | RSI: 67.4, Lower BB: $18.3378, Upper BB: $19.0085 | Overbought (RSI=67.4) at upper Bollinger Band |
-| **USDJPY=X** | FOREX | HOLD | $158.5120 | RSI: 49.9, Lower BB: $156.6727, Upper BB: $160.2466 | No extreme volatility or RSI signals |
+| **BTC-USD** | CRYPTO | SELL | $59,791.0898 | SMA 200: $71,810.55, MACD: -4431.1434, Signal: -4453.6477 | MACD cross down or bearish trend break |
+| **ETH-USD** | CRYPTO | SELL | $1,657.4900 | SMA 200: $2,106.22, MACD: -149.9141, Signal: -154.2329 | MACD cross down or bearish trend break |
+| **GLD** | COMMODITY | SELL | $334.4000 | SMA 100: $381.14, Donchian High: $380.18, Donchian Low: $313.96 | Breakout below 10-day low or bearish trend break |
+| **SLV** | COMMODITY | SELL | $39.4000 | SMA 100: $53.07, Donchian High: $48.32, Donchian Low: $34.48 | Breakout below 10-day low or bearish trend break |
+| **USO** | COMMODITY | SELL | $137.7700 | SMA 100: $140.81, Donchian High: $171.82, Donchian Low: $132.28 | Breakout below 10-day low or bearish trend break |
+| **DBA** | COMMODITY | SELL | $26.7500 | SMA 100: $27.85, Donchian High: $27.17, Donchian Low: $25.99 | Breakout below 10-day low or bearish trend break |
+| **EURUSD=X** | FOREX | HOLD | $1.0939 | RSI: 31.8, Lower BB: $1.0845, Upper BB: $1.1296 | No extreme volatility or RSI signals |
+| **GBPUSD=X** | FOREX | HOLD | $1.3099 | RSI: 37.2, Lower BB: $1.2963, Upper BB: $1.3548 | No extreme volatility or RSI signals |
+| **USDMXN=X** | FOREX | SELL | $19.6270 | RSI: 75.0, Lower BB: $18.1024, Upper BB: $19.5844 | Overbought (RSI=75.0) at upper Bollinger Band |
+| **USDJPY=X** | FOREX | HOLD | $159.5150 | RSI: 58.0, Lower BB: $157.4064, Upper BB: $160.4268 | No extreme volatility or RSI signals |

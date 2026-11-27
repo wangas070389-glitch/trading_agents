@@ -1,9 +1,9 @@
 # Strategy 29 Live Status Report
 
-**Last Run:** 2026-11-20 22:09:19
+**Last Run:** 2026-11-27 22:54:37
 **HMM Regime State:** Bull
-**Total Capital:** $206,598.54 MXN
-**Cash Balance:** $206,598.54 MXN
+**Total Capital:** $206,858.25 MXN
+**Cash Balance:** $206,858.25 MXN
 
 ## Current Holdings
 

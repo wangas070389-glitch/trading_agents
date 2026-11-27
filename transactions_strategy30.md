@@ -388,4 +388,6 @@
 | 2026-11-20 | CASH_SWEEP | INTEREST | 1.0000 | $9.6913 | $+9.69 | Market | FILLED | USD Sweep interest |
 | 2026-11-20 | AMZN | SELL | 66.8385 | $246.8200 | $+16,495.42 | Market | FILLED | MACD crossover or Trend break exit |
 | 2026-11-20 | CASH_SWEEP | INTEREST | 1.0000 | $0.0992 | $+0.10 | Market | FILLED | USD Sweep interest |
+| 2026-11-27 | CASH_SWEEP | INTEREST | 1.0000 | $84.3418 | $+84.34 | Market | FILLED | USD Sweep interest |
+| 2026-11-27 | AAPL | BUY | 48.8775 | $358.5400 | $-17,526.31 | Market | FILLED | Golden MACD US entry |
 ---

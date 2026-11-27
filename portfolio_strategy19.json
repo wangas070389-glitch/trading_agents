@@ -3,11 +3,19 @@
   "capital_injections": 0.0,
   "total_funded_capital": 199420.94,
   "nav": 174778.22,
-  "total_capital": 136069.27,
-  "cash_balance": 136069.27,
+  "total_capital": 135845.223072,
+  "cash_balance": 0.0,
   "holdings_value": 174778.22,
   "net_trading_profit": -24642.72,
   "net_trading_return_pct": -12.36,
-  "holdings": [],
-  "last_updated": "2026-11-20 22:09:06"
+  "holdings": [
+    {
+      "ticker": "QQQ",
+      "shares": 10.63202820627872,
+      "buy_price": 12776.981064795982,
+      "last_price": 12776.981064795982,
+      "target_weight": 1.0
+    }
+  ],
+  "last_updated": "2026-11-27 22:54:23"
 }

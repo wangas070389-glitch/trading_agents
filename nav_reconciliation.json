@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-20T22:09:22.446611",
+  "generated_at": "2026-11-27T22:54:41.748975",
   "strategies": [
     {
       "strategy": "s2",
       "ledger": "transactions_macd.md",
-      "rows": 538,
+      "rows": 539,
       "ledger_positions": {
         "GAPB.MX": 23.0,
         "FEMSAUBD.MX": 44.0,
@@ -24,18 +24,18 @@
         "GMEXICOB.MX": 65.0
       },
       "position_differences": {},
-      "cash_delta": 27952.97,
+      "cash_delta": 28014.13,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [
         "Line 300: FILLED row carries an 'execution failed' note (META BUY); counted as executed",
         "Line 438: FILLED row carries an 'execution failed' note (META SELL); counted as executed"
       ],
-      "expected_cash": 47952.96610000002,
-      "actual_cash": 47952.95,
+      "expected_cash": 48014.126600000025,
+      "actual_cash": 48014.11,
       "cash_difference": -0.02,
-      "portfolio_sha256": "be86ec24d9ffd347ca5a50dd389eb20b16ea43a429efb0bf7b30e5535a98f029",
-      "ledger_sha256": "57db7dbe75ae0cb6fd0d1763f8da6289a256baf7ecbaeff499a68023834e5a24"
+      "portfolio_sha256": "8422d05230934f312b76e4e4c8aa0d550ceede207e3c2ef1c9b4f20dfc84a6f5",
+      "ledger_sha256": "51de128d797d7b84cb54d5438daa7bbe37b6a9dee457987152102ef6dfebe035"
     },
     {
       "strategy": "s4",
@@ -55,13 +55,13 @@
       "expected_cash": 81860.20999999999,
       "actual_cash": 107320.17,
       "cash_difference": 25459.96,
-      "portfolio_sha256": "e0a1abe0da9bfa7f232ee780158da034fbbc0092c0da248d040144ce307e1a4e",
-      "ledger_sha256": "e9719a9e2621dd008696e04e4259a777643ec322c4b31c3f79e7430a767c7a6e"
+      "portfolio_sha256": "3899d2268604efe6ecccc647a2ed253e4ac13188aec791879c717e612e226cf8",
+      "ledger_sha256": "2ccc66507c1e9dff3262572b16d0c3ee257c43ab4306149ae8ad530f8832746a"
     },
     {
       "strategy": "s8",
       "ledger": "transactions_dividends.md",
-      "rows": 476,
+      "rows": 477,
       "ledger_positions": {
         "BBAJIOO.MX": 833.01,
         "AC.MX": 210.6,
@@ -75,47 +75,47 @@
         "SPG": 11.045459878265088
       },
       "position_differences": {},
-      "cash_delta": -154887.2,
+      "cash_delta": -154829.66,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [],
-      "expected_cash": 45112.79999999984,
-      "actual_cash": 45112.8,
+      "expected_cash": 45170.33999999985,
+      "actual_cash": 45170.34,
       "cash_difference": 0.0,
-      "portfolio_sha256": "4063839656785069f3fcd90c0c7292de4eafb1b3fe8fcb458089179084e4c1d6",
-      "ledger_sha256": "dba8c1366369915ea1a028f90a04db074dbfeacd82cdbde7ba318f21a4f52d47"
+      "portfolio_sha256": "e4fe1312022247edee0525c9b65fa38f2a0121db51eee59f3d057f4be2350c83",
+      "ledger_sha256": "1de1c630c3372922e0eb8d03a88e2d2d4b81dcd76dd664732cb34aab2c09bf09"
     },
     {
       "strategy": "s12",
       "ledger": "transactions_strategy12.md",
-      "rows": 455,
+      "rows": 456,
       "ledger_positions": {
         "TQQQ": -0.00010000000000331966
       },
       "portfolio_positions": {},
       "position_differences": {},
-      "cash_delta": -2731.13,
+      "cash_delta": -2483.15,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [],
-      "expected_cash": 197268.86566197994,
-      "actual_cash": 197268.74,
-      "cash_difference": -0.13,
-      "portfolio_sha256": "f5d98674374ea25ec04af1dce865e7c7b615a88348e7673a51d6696e84451033",
-      "ledger_sha256": "befbe00f41659cca52ee58cf980dff28e566de216ea7ac3bf13e2c50fb261d16"
+      "expected_cash": 197516.85206197994,
+      "actual_cash": 197516.73,
+      "cash_difference": -0.12,
+      "portfolio_sha256": "6b66e577406bb1d819fbc136e99a9eb1a56e7bc8b1f15bcf168fdb8fa4411a52",
+      "ledger_sha256": "c109801f52618972ed846703b938abe952b2aa5defacfb01c537c7abac9f4e9c"
     },
     {
       "strategy": "s14",
       "ledger": "transactions_strategy14.md",
-      "rows": 909,
+      "rows": 912,
       "ledger_positions": {
-        "TQQQ": 25.005099999999995
+        "TQQQ": 19.754099999999994
       },
       "portfolio_positions": {
-        "TQQQ": 25.004902223326784
+        "TQQQ": 19.75395066943326
       },
       "position_differences": {},
-      "cash_delta": -91679.24,
+      "cash_delta": -86429.26,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [
@@ -124,21 +124,21 @@
       "expected_cash": null,
       "actual_cash": null,
       "cash_difference": null,
-      "portfolio_sha256": "80c6dfe00e8fff17cecb8d9bb3ab4b0066093e0f51e1374e0214703a3362a981",
-      "ledger_sha256": "59d78d220a1916f29e58af1cdee93924e518eb65fea57f8193762752202c699b"
+      "portfolio_sha256": "119ffbe21b8757fdc30c9415ea9c340f370c94cc8fe2158bf05cf107201b6eed",
+      "ledger_sha256": "074c5ae917fa84a1a18b95df65595fc97e0b3822d3b324defaf2d23f08784786"
     },
     {
       "strategy": "s15",
       "ledger": "transactions_strategy15.md",
-      "rows": 909,
+      "rows": 912,
       "ledger_positions": {
-        "TQQQ": 25.007300000000008
+        "TQQQ": 19.756400000000006
       },
       "portfolio_positions": {
-        "TQQQ": 25.00727887842292
+        "TQQQ": 19.756339499235917
       },
       "position_differences": {},
-      "cash_delta": -91686.65,
+      "cash_delta": -86436.77,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [
@@ -147,8 +147,8 @@
       "expected_cash": null,
       "actual_cash": null,
       "cash_difference": null,
-      "portfolio_sha256": "7a69662ad33341c62e08abf447329ea1afcb8b891915d3460100651fa81b3845",
-      "ledger_sha256": "90b3a303d7e160ba8b2cb656bca95a706d3d4b525d9fb1eda9e52848c494c8a1"
+      "portfolio_sha256": "d5004e8387f5ca4a438412981f2d1e93e607c47415444c1ae4cd29f6c1eef3bb",
+      "ledger_sha256": "381694c6578bc8b113c12d53ae01d5043365e9ef94a047a4cac8bef98a6bde3d"
     }
   ]
 }
