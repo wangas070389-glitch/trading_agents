@@ -554,4 +554,7 @@
 | 2026-11-27 | BONDIA | INTEREST | 1.0000 | $21.9211 | $0.00 | $21.92 | Accrued interest on sweep balance |
 | 2026-11-27 | GLD | SELL | 23.0000 | $6563.2690 | $437.77 | $150,517.42 | Regime shifted out of Bear mode |
 | 2026-11-27 | SPY | BUY | 10.0000 | $14294.7374 | $414.55 | $-143,361.92 | Bull regime allocation |
+| 2026-12-02 | BONDIA | INTEREST | 1.0000 | $20.7035 | $0.00 | $20.70 | Accrued interest on sweep balance |
+| 2026-12-02 | CASH | DEPOSIT | 1.0000 | $2000.0000 | $0.00 | $-2,000.00 | Monthly DCA savings contribution |
+| 2026-12-02 | SPY | SELL | 10.0000 | $14496.0155 | $420.38 | $144,539.77 | Regime shifted out of Bull mode |
 ---

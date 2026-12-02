@@ -245,4 +245,6 @@
 | 2026-11-06 | BONDIA | INTEREST | 1.0000 | $0.2991 | $0.00 | $0.30 | Accrued interest on sweep balance |
 | 2026-11-10 | BONDIA | INTEREST | 1.0000 | $152.7143 | $0.00 | $152.71 | Accrued interest on sweep balance |
 | 2026-11-13 | BONDIA | INTEREST | 1.0000 | $114.2834 | $0.00 | $114.28 | Accrued interest on sweep balance |
+| 2026-12-02 | BONDIA | INTEREST | 1.0000 | $716.0046 | $0.00 | $716.00 | Accrued interest on sweep balance |
+| 2026-12-02 | CASH | DEPOSIT | 1.0000 | $2000.0000 | $0.00 | $-2,000.00 | Monthly DCA savings contribution |
 ---

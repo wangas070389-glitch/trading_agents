@@ -1,8 +1,8 @@
 # Strategy 12: VTTL Live Report
-**Execution:** 2026-11-27 22:54:09 | **Signal date:** 2026-11-27
+**Execution:** 2026-12-02 15:48:40 | **Signal date:** 2026-12-01
 
-* **NAV:** $197,516.73 MXN | **Cash (Bondia):** $197,516.73 MXN | **TQQQ:** $0.00 MXN
-* **Trend (QQQ>SMA200):** OFF | **Vol 20d:** 49.0% | **Exposicion objetivo:** 0.00x
+* **NAV:** $199,682.86 MXN | **Cash (Bondia):** $199,682.86 MXN | **TQQQ:** $0.00 MXN
+* **Trend (QQQ>SMA200):** OFF | **Vol 20d:** 48.2% | **Exposicion objetivo:** 0.00x
 * **w_TQQQ:** actual 0.000 -> objetivo 0.000
 
 ## Acciones

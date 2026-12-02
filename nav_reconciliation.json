@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-27T22:54:41.748975",
+  "generated_at": "2026-12-02T15:49:08.624619",
   "strategies": [
     {
       "strategy": "s2",
       "ledger": "transactions_macd.md",
-      "rows": 539,
+      "rows": 540,
       "ledger_positions": {
         "GAPB.MX": 23.0,
         "FEMSAUBD.MX": 44.0,
@@ -24,23 +24,23 @@
         "GMEXICOB.MX": 65.0
       },
       "position_differences": {},
-      "cash_delta": 28014.13,
+      "cash_delta": 28055.1,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [
         "Line 300: FILLED row carries an 'execution failed' note (META BUY); counted as executed",
         "Line 438: FILLED row carries an 'execution failed' note (META SELL); counted as executed"
       ],
-      "expected_cash": 48014.126600000025,
-      "actual_cash": 48014.11,
+      "expected_cash": 48055.09970000002,
+      "actual_cash": 48055.08,
       "cash_difference": -0.02,
-      "portfolio_sha256": "8422d05230934f312b76e4e4c8aa0d550ceede207e3c2ef1c9b4f20dfc84a6f5",
-      "ledger_sha256": "51de128d797d7b84cb54d5438daa7bbe37b6a9dee457987152102ef6dfebe035"
+      "portfolio_sha256": "7e0bffecc698115cfe83fc46728629e70ab2949fe71434c248d058c3fe08e0c9",
+      "ledger_sha256": "f2ee9e7ec5953a4c94f12bc1f11e98b3e8d75f35277883d3070e6b2196d32c07"
     },
     {
       "strategy": "s4",
       "ledger": "transactions_us_dcs.md",
-      "rows": 8,
+      "rows": 9,
       "ledger_positions": {
         "AVGO": 65.0
       },
@@ -48,20 +48,22 @@
       "position_differences": {
         "AVGO": 65.0
       },
-      "cash_delta": -17461.24,
+      "cash_delta": -18461.24,
       "status": "MISMATCH",
-      "errors": [],
+      "errors": [
+        "Line 14: funding sign contradicts action"
+      ],
       "warnings": [],
-      "expected_cash": 81860.20999999999,
-      "actual_cash": 107320.17,
-      "cash_difference": 25459.96,
-      "portfolio_sha256": "3899d2268604efe6ecccc647a2ed253e4ac13188aec791879c717e612e226cf8",
-      "ledger_sha256": "2ccc66507c1e9dff3262572b16d0c3ee257c43ab4306149ae8ad530f8832746a"
+      "expected_cash": 80860.20999999999,
+      "actual_cash": 108320.17,
+      "cash_difference": 27459.96,
+      "portfolio_sha256": "16cb70c8573a3c90705a6dd1dc241079f168cf20a037b3ee864f43585b6c9632",
+      "ledger_sha256": "769f8f4123513182a98cf5ba09b6a1602b13ad258d55bf372b86bf56523dd21f"
     },
     {
       "strategy": "s8",
       "ledger": "transactions_dividends.md",
-      "rows": 477,
+      "rows": 479,
       "ledger_positions": {
         "BBAJIOO.MX": 833.01,
         "AC.MX": 210.6,
@@ -75,39 +77,39 @@
         "SPG": 11.045459878265088
       },
       "position_differences": {},
-      "cash_delta": -154829.66,
+      "cash_delta": -152789.41,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [],
-      "expected_cash": 45170.33999999985,
-      "actual_cash": 45170.34,
+      "expected_cash": 47210.58999999985,
+      "actual_cash": 47210.59,
       "cash_difference": 0.0,
-      "portfolio_sha256": "e4fe1312022247edee0525c9b65fa38f2a0121db51eee59f3d057f4be2350c83",
-      "ledger_sha256": "1de1c630c3372922e0eb8d03a88e2d2d4b81dcd76dd664732cb34aab2c09bf09"
+      "portfolio_sha256": "b2ae71b1920b868628471e5c7565b0408021a2131d3e11c0056fd121bbcdc47d",
+      "ledger_sha256": "ad61b6a4fd74a116c57892cddfc5d2ae556d245facac27d028712341ceb8aa03"
     },
     {
       "strategy": "s12",
       "ledger": "transactions_strategy12.md",
-      "rows": 456,
+      "rows": 458,
       "ledger_positions": {
         "TQQQ": -0.00010000000000331966
       },
       "portfolio_positions": {},
       "position_differences": {},
-      "cash_delta": -2483.15,
+      "cash_delta": -317.02,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [],
-      "expected_cash": 197516.85206197994,
-      "actual_cash": 197516.73,
+      "expected_cash": 199682.97996197993,
+      "actual_cash": 199682.86,
       "cash_difference": -0.12,
-      "portfolio_sha256": "6b66e577406bb1d819fbc136e99a9eb1a56e7bc8b1f15bcf168fdb8fa4411a52",
-      "ledger_sha256": "c109801f52618972ed846703b938abe952b2aa5defacfb01c537c7abac9f4e9c"
+      "portfolio_sha256": "d9af55c98a481738eda1963107d6a11d2c4d81d2fef1ec16cb4329c94128ab4e",
+      "ledger_sha256": "4ee95aa3bfc265ea544b31585ca35cc1d05ce0771c92ae2371f559077daf13bb"
     },
     {
       "strategy": "s14",
       "ledger": "transactions_strategy14.md",
-      "rows": 912,
+      "rows": 915,
       "ledger_positions": {
         "TQQQ": 19.754099999999994
       },
@@ -115,7 +117,7 @@
         "TQQQ": 19.75395066943326
       },
       "position_differences": {},
-      "cash_delta": -86429.26,
+      "cash_delta": -84280.72,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [
@@ -124,13 +126,13 @@
       "expected_cash": null,
       "actual_cash": null,
       "cash_difference": null,
-      "portfolio_sha256": "119ffbe21b8757fdc30c9415ea9c340f370c94cc8fe2158bf05cf107201b6eed",
-      "ledger_sha256": "074c5ae917fa84a1a18b95df65595fc97e0b3822d3b324defaf2d23f08784786"
+      "portfolio_sha256": "a16c3ca78d2f3e617c758a4eada3aecbba8d5534cde23fd38f48e160b0425a2a",
+      "ledger_sha256": "06d09c37417ef9a4e60a3a27e09468d636d7a6cdfcd1fdb6971143f3631d0883"
     },
     {
       "strategy": "s15",
       "ledger": "transactions_strategy15.md",
-      "rows": 912,
+      "rows": 915,
       "ledger_positions": {
         "TQQQ": 19.756400000000006
       },
@@ -138,7 +140,7 @@
         "TQQQ": 19.756339499235917
       },
       "position_differences": {},
-      "cash_delta": -86436.77,
+      "cash_delta": -84288.22,
       "status": "VERIFIED",
       "errors": [],
       "warnings": [
@@ -147,8 +149,8 @@
       "expected_cash": null,
       "actual_cash": null,
       "cash_difference": null,
-      "portfolio_sha256": "d5004e8387f5ca4a438412981f2d1e93e607c47415444c1ae4cd29f6c1eef3bb",
-      "ledger_sha256": "381694c6578bc8b113c12d53ae01d5043365e9ef94a047a4cac8bef98a6bde3d"
+      "portfolio_sha256": "0ee1c80846c1d3b955c1318f00d25e939dc09174d5af137c19869e45e65f8e67",
+      "ledger_sha256": "cd21119e02e3cb477720bae6e74a229d2962dd568a0d498297264f273e1cd893"
     }
   ]
 }

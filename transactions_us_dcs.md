@@ -11,6 +11,7 @@
 | 2026-09-01 | CASH | DEPOSIT | 1.00 | $1000.00 | $0.00 | $1,000.00 | Monthly savings contribution |
 | 2026-10-01 | CASH | DEPOSIT | 1.00 | $1000.00 | $0.00 | $1,000.00 | Monthly savings contribution |
 | 2026-11-02 | CASH | DEPOSIT | 1.00 | $1000.00 | $0.00 | $1,000.00 | Monthly savings contribution |
+| 2026-12-02 | CASH | DEPOSIT | 1.00 | $1000.00 | $0.00 | $-1,000.00 | Monthly savings contribution |
 ---
 
 
@@ -18,7 +19,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial + Inflow Capital**: $67,758.57 USD
+* **Initial + Inflow Capital**: $77,150.10 USD
 * **Total Deployed Capital**: $0.00 USD (0.0% invested)
-* **Unallocated Cash Reserves**: $107,320.17 USD (100.0% cash)
-* **Current Portfolio Market Value**: $107,320.17 USD (including cash)
+* **Unallocated Cash Reserves**: $108,320.17 USD (100.0% cash)
+* **Current Portfolio Market Value**: $108,320.17 USD (including cash)
