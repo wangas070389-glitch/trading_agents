@@ -1,7 +1,7 @@
 # Strategy 15: TRACK Live Report
-**Execution:** 2026-12-03 20:20:09 | **Signal date:** 2026-12-02 | **alpha:** 1/252
+**Execution:** 2026-12-03 20:52:06 | **Signal date:** 2026-12-02 | **alpha:** 1/252
 
-* **NAV:** $247,233.93 MXN | Cash MXN $177,081.56 | Cash USD $2,499.64 | TQQQ $20,882.33
+* **NAV:** $247,125.38 MXN | Cash MXN $177,082.26 | Cash USD $2,499.65 | TQQQ $20,785.51
 * **Objetivo mezclado:** w_TQQQ=0.078, f_USD=0.226
 
 ## Pesos fixed-share (piso garantizado alpha/N = 0.066%)
