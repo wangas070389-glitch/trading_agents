@@ -185,6 +185,7 @@
 | 2026-12-02 | USDJPY=X | SELL | 414.0000 | $160.8800 | $193.15 | $66,411.17 | Exit: Overbought (RSI=69.0) at upper Bollinger Band |
 | 2026-12-02 | DBA | SELL-REJECTED | 733.0000 | $26.6600 | $0.00 | $19,541.78 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
 | 2026-12-03 | DBA | SELL-REJECTED | 733.0000 | $26.5600 | $0.00 | $19,468.48 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
+| 2026-12-03 | DBA | SELL-REJECTED | 733.0000 | $26.5800 | $0.00 | $19,483.14 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
 ---
 
 
@@ -192,7 +193,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial + Inflow Capital**: $75,295.09 USD
-* **Total Deployed Capital**: $301,793.24 USD (15.2% invested)
-* **Unallocated Cash Reserves**: $1,697,278.81 USD (85.3% cash)
-* **Current Portfolio Market Value**: $1,990,313.53 USD (including cash)
+* **Initial + Inflow Capital**: $75,403.95 USD
+* **Total Deployed Capital**: $301,793.24 USD (15.0% invested)
+* **Unallocated Cash Reserves**: $1,716,705.45 USD (85.4% cash)
+* **Current Portfolio Market Value**: $2,009,883.26 USD (including cash)

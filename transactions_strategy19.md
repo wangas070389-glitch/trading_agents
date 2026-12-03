@@ -89,4 +89,5 @@
 | 2026-12-02 | QQQ | SELL | 10.6320 | $13042.37 | $+138,264.70 | Market | FILLED | PF switch to CASH |
 | 2026-12-02 | BONDIA | INTEREST | 1.0000 | $0.78 | $+0.78 | Market | FILLED | Yield on cash for 0.0317 days. |
 | 2026-12-03 | BONDIA | INTEREST | 1.0000 | $24.98 | $+24.98 | Market | FILLED | Yield on cash for 1.0105 days. |
+| 2026-12-03 | BONDIA | INTEREST | 1.0000 | $0.23 | $+0.23 | Market | FILLED | Yield on cash for 0.0092 days. |
 ---

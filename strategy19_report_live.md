@@ -1,12 +1,12 @@
 # Strategy 19: Particle Filter QQQ / TQQQ / SQQQ Live Execution Report
-**Execution Timestamp:** 2026-12-03 16:49:39 | **Strategy Version:** Live V1
+**Execution Timestamp:** 2026-12-03 17:02:52 | **Strategy Version:** Live V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $138,290.46 MXN
-* **Total Cash sweep Balance:** $138,290.46 MXN (Parked in Bondia compound at 6.53% APR)
+* **Total Portfolio NAV:** $138,290.69 MXN
+* **Total Cash sweep Balance:** $138,290.69 MXN (Parked in Bondia compound at 6.53% APR)
 * **Equity Exposure:** 0.0%
 * **Asset Allocation Target:** CASH
-* **USD/MXN Exchange Rate:** 19.7038
+* **USD/MXN Exchange Rate:** 19.6948
 
 ## 2. Current Holdings
 | Ticker | Shares Held | Buy Price (USD) | Last Price (USD) | Market Value (USD) | Market Value (MXN) | Target Weight |
@@ -17,5 +17,5 @@
 * **Latent Drift (Posterior $\hat{\mu}_t$):** +4.86% annualized\n* **Latent Volatility (Posterior $\hat{\sigma}_t$):** 39.74% annualized\n* **Probability of Bull Regime ($P(\mu_t > 0)$):** 54.2%\n* **Volatility Drag Regime:** HIGH VOLATILITY (Leverage Disabled)
 
 ## 4. Today's Execution Logs
-* **[INTEREST]** Cash sweep accrued yield of $24.9789 MXN.
+* **[INTEREST]** Cash sweep accrued yield of $0.2272 MXN.
 * Hold current position in **CASH**; no transition trades required.

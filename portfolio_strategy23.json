@@ -13,11 +13,11 @@
       "ticker": "TQQQ",
       "shares": 172.2275469268947,
       "buy_price": 1266.8937767035532,
-      "last_price": 1067.3439721194154,
+      "last_price": 1066.7246082754573,
       "peak_price": 1357.9604367204302
     }
   ],
-  "last_updated": "2026-12-03 16:49:44",
+  "last_updated": "2026-12-03 17:02:58",
   "last_rebalance_date": "2026-10-16",
-  "total_portfolio_value_mxn": 183826.03
+  "total_portfolio_value_mxn": 183719.36
 }
