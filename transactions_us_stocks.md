@@ -1203,6 +1203,12 @@
 | 2026-12-02 | AMD | SELL-REJECTED | 31 | 457.22 | +14,173.82 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
 | 2026-12-02 | AMZN | BUY-REJECTED | 72 | 261.79 | +18,848.88 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
 | 2026-12-02 | TSLA | BUY-REJECTED | 45 | 422.39 | +19,007.33 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
+| 2026-12-03 | MSFT | SELL-REJECTED | 31 | 468.20 | +14,514.20 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-03 | NVDA | SELL-REJECTED | 94 | 151.10 | +14,203.16 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-03 | META | SELL-REJECTED | 32 | 633.57 | +20,274.24 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-03 | AMD | SELL-REJECTED | 31 | 492.09 | +15,254.90 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-03 | AMZN | BUY-REJECTED | 72 | 259.45 | +18,680.76 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
+| 2026-12-03 | TSLA | BUY-REJECTED | 43 | 428.80 | +18,438.40 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
 ---
 
 
@@ -1210,7 +1216,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial Starting Capital**: $76,069.28 USD
+* **Initial Starting Capital**: $75,274.71 USD
 * **Total Deployed Capital**: $73,707.89 USD (-63.8% invested)
 * **Unallocated Cash Reserves**: $-193,170.91 USD (167.1% cash)
 * **Current Portfolio Market Value**: $-115,591.10 USD (including cash)

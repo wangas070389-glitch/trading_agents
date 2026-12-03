@@ -32,7 +32,7 @@
     "us_dcs": {
       "alloc_usd": 11478.330206295175,
       "last_nav": 108320.17,
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "tr_index": 0.9992450095747345
     },
     "alternatives": {
@@ -1440,6 +1440,24 @@
         "strategy15": 1.156205,
         "strategy17": 0.988698
       }
+    },
+    {
+      "date": "2026-12-03",
+      "nav_usd": 294882.59,
+      "idx": {
+        "core": 0.964636,
+        "macd": 1.096073,
+        "us_dcs": 0.999245,
+        "alternatives": 12.886913,
+        "high_beta": 0.991042,
+        "dividends": 1.150306,
+        "strategy9": 0.887897,
+        "strategy12": 0.9268,
+        "strategy13": 1.035116,
+        "strategy14": 1.156238,
+        "strategy15": 1.156205,
+        "strategy17": 0.988698
+      }
     }
   ],
   "rebalances": [
@@ -1464,6 +1482,6 @@
       "max_drift": 0.0445
     }
   ],
-  "last_updated": "2026-12-02 16:34:50",
+  "last_updated": "2026-12-03 16:49:52",
   "total_portfolio_value_usd": 294882.59139448026
 }

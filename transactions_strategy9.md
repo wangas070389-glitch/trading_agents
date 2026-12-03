@@ -558,4 +558,6 @@
 | 2026-12-02 | CASH | DEPOSIT | 1.0000 | $2000.0000 | $0.00 | $-2,000.00 | Monthly DCA savings contribution |
 | 2026-12-02 | SPY | SELL | 10.0000 | $14496.0155 | $420.38 | $144,539.77 | Regime shifted out of Bull mode |
 | 2026-12-02 | BONDIA | INTEREST | 1.0000 | $0.9676 | $0.00 | $0.97 | Accrued interest on sweep balance |
+| 2026-12-03 | BONDIA | INTEREST | 1.0000 | $30.9278 | $0.00 | $30.93 | Accrued interest on sweep balance |
+| 2026-12-03 | SPY | BUY | 10.0000 | $14566.4738 | $422.43 | $-146,087.17 | Bull regime allocation |
 ---

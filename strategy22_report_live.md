@@ -1,18 +1,18 @@
 # Strategy 22: Walk-Forward ML Live Report
-**Report Generated:** 2026-12-02 16:34:36
+**Report Generated:** 2026-12-03 16:49:42
 
 ## Current Status
-* **Total Portfolio Value:** $207,402.40 MXN
+* **Total Portfolio Value:** $217,332.83 MXN
 * **Cash Balance:** $-0.00 MXN
 * **Holding Asset:** TQQQ
 
 ## ML Prediction Details
-* **Bear (SQQQ) Probability:** 40.44%
-* **Chop (CASH) Probability:** 25.01%
-* **Bull (TQQQ) Probability:** 34.55%
-* **Proposed Target:** SQQQ (Confidence: 40.44%)
+* **Bear (SQQQ) Probability:** 32.10%
+* **Chop (CASH) Probability:** 35.92%
+* **Bull (TQQQ) Probability:** 31.98%
+* **Proposed Target:** CASH (Confidence: 35.92%)
 * **Gate Triggered:** False (Threshold: 45.0%)
 
 ## Execution Log
-* **Action:** No action. Model predicted SQQQ but confidence (40.4%) gate did not trigger.
+* **Action:** No action. Model predicted CASH but confidence (35.9%) gate did not trigger.
 * **Last Rebalance Date:** 2026-10-30

@@ -519,4 +519,6 @@
 | 2026-12-02 | BONDIA | INTEREST | 1.0000 | $182.6532 | $0.00 | $182.65 | Accrued interest on sweep balance |
 | 2026-12-02 | CASH | DEPOSIT | 1.0000 | $2000.0000 | $0.00 | $-2,000.00 | Monthly DCA savings contribution |
 | 2026-12-02 | BONDIA | INTEREST | 1.0000 | $1.2398 | $0.00 | $1.24 | Accrued interest on sweep balance |
+| 2026-12-03 | BONDIA | INTEREST | 1.0000 | $39.6308 | $0.00 | $39.63 | Accrued interest on sweep balance |
+| 2026-12-03 | TQQQ | BUY_TQQQ | 185.1484 | $1066.4378 | $0.00 | $-197,449.27 | Direct asset trend breakout entry |
 ---

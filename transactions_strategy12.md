@@ -461,4 +461,5 @@
 | 2026-12-02 | BONDIA | INTEREST | 1.0000 | $166.1279 | $0.00 | Sweep interest |
 | 2026-12-02 | CASH | DEPOSIT | 1.0000 | $2000.0000 | $0.00 | Monthly DCA |
 | 2026-12-02 | BONDIA | INTEREST | 1.0000 | $1.1288 | $0.00 | Sweep interest |
+| 2026-12-03 | BONDIA | INTEREST | 1.0000 | $36.0779 | $0.00 | Sweep interest |
 ---

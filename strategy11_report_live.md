@@ -1,22 +1,23 @@
 # Strategy 11: CCI-ADX Twin Strategy Execution Report
-**Execution Date:** 2026-12-02 16:34:11 | **Strategy Version:** Twin V1
+**Execution Date:** 2026-12-03 16:49:26 | **Strategy Version:** Twin V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $219,348.45 MXN
-* **Total Cash Balance:** $219,348.45 MXN (Parked compounding in Bondia sweep at 6.53% APR)
-* **Equity Exposure:** 0.0%
-* **Active Regime:** State 2 (Range-bound chop, mean-reversion detected on QQQ)
+* **Total Portfolio NAV:** $219,388.08 MXN
+* **Total Cash Balance:** $21,938.81 MXN (Parked compounding in Bondia sweep at 6.53% APR)
+* **Equity Exposure:** 90.0%
+* **Active Regime:** State 0 (Bull trend, low volatility detected on QQQ)
 
 ## 2. Current Holdings
 | Ticker | Type | Side | Shares | Buy Price (MXN) | Last Price (MXN) | Market Value (MXN) |
 | :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **TQQQ** | LEVERAGED INTRADAY | LONG | 185.1484 | $1,066.44 | $1,066.44 | $197,449.27 |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash reserves earned $$1.2398 MXN sweep interest.
-* No trades or rebalancing actions triggered in this 30-minute interval.
+* **[INTEREST ACCRUED]** Cash reserves earned $$39.6308 MXN sweep interest.
+* ENTERED LONG trend breakout on TQQQ at $1,066.44 MXN (ADX=32.9, CCI=191.3).
 
 ## 4. CCI-ADX Telemetry
-  * Decoded Regime: HMM State 1 -> **Regime 2 (Range-bound chop, mean-reversion detected on QQQ)**
-  * QQQ Close: $665.43 USD
-  * TQQQ CCI (10): -57.4 | ADX (7): 70.2
-  * SQQQ CCI (10): 49.8 | ADX (7): 67.6
+  * Decoded Regime: HMM State 1 -> **Regime 0 (Bull trend, low volatility detected on QQQ)**
+  * QQQ Close: $674.22 USD
+  * TQQQ CCI (10): 191.3 | ADX (7): 32.9
+  * SQQQ CCI (10): -194.0 | ADX (7): 32.2
