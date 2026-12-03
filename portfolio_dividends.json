@@ -4,7 +4,7 @@
   "total_funded_capital": 202000.0,
   "nav": 203573.35,
   "total_capital": 211573.35,
-  "cash_balance": 47219.6,
+  "cash_balance": 47220.77,
   "holdings_value": 161789.42,
   "net_trading_profit": 1573.35,
   "net_trading_return_pct": 0.78,
@@ -13,7 +13,7 @@
       "ticker": "BBAJIOO.MX",
       "shares": 833.0067411176648,
       "buy_price": 56.529998779296875,
-      "last_price": 56.779998779296875,
+      "last_price": 55.599998474121094,
       "target_weight": 0.2,
       "dividend_rate": 4.71,
       "last_dividend": 1.906996,
@@ -24,7 +24,7 @@
       "ticker": "AC.MX",
       "shares": 210.59683618264089,
       "buy_price": 193.35000610351562,
-      "last_price": 246.72999572753906,
+      "last_price": 248.47999572753906,
       "target_weight": 0.2,
       "dividend_rate": 9.78,
       "last_dividend": 2.0,
@@ -35,7 +35,7 @@
       "ticker": "FUNO11.MX",
       "shares": 1327.213140686486,
       "buy_price": 30.68000030517578,
-      "last_price": 36.470001220703125,
+      "last_price": 36.5099983215332,
       "target_weight": 0.2,
       "dividend_rate": 2.61,
       "last_dividend": 0.68,
@@ -46,7 +46,7 @@
       "ticker": "SPG",
       "shares": 11.045459878265088,
       "buy_price": 4178.812281872408,
-      "last_price": 4516.558621079894,
+      "last_price": 4534.227395768394,
       "target_weight": 0.2,
       "dividend_rate": 9.2,
       "last_dividend": 2.25,
@@ -54,6 +54,6 @@
       "payment_date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-03 17:02:09",
+  "last_updated": "2026-12-03 20:19:29",
   "last_rebalance_date": "2026-11-03"
 }

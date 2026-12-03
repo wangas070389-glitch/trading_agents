@@ -1,7 +1,7 @@
 # Strategy 14: HEDGE Live Report
-**Execution:** 2026-12-03 17:02:41 | **Signal date:** 2026-12-02
+**Execution:** 2026-12-03 20:20:08 | **Signal date:** 2026-12-02
 
-* **NAV:** $247,373.82 MXN | Cash MXN $177,072.61 | Cash USD $2,500.34 | TQQQ $21,059.44
+* **NAV:** $247,224.23 MXN | Cash MXN $177,076.95 | Cash USD $2,500.39 | TQQQ $20,874.68
 * **Objetivo mezclado:** w_TQQQ=0.078, f_USD=0.226
 
 ## Pesos del agregador (confianza aprendida)

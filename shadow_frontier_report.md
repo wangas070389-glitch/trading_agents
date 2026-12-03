@@ -1,5 +1,5 @@
 # Shadow Frontier — Live Track Record of the Allocation Layer
-**Generated:** 2026-12-03 17:03:07 | Inception: 2026-07-14 (142 calendar days) | Virtual capital: $100,000 USD
+**Generated:** 2026-12-03 20:20:36 | Inception: 2026-07-14 (142 calendar days) | Virtual capital: $100,000 USD
 **Weights (frozen):** efficient_frontier_report.md 2026-07-11 -- Risk Parity, hurdle-filtered (RECOMMENDED)
 
 This book paper-trades the recommended frontier allocation itself, marked

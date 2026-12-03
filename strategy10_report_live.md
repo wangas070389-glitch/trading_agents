@@ -1,9 +1,9 @@
 # Strategy 10: Upgraded Intraday VWAP Execution Report
-**Execution Date:** 2026-12-03 17:02:35 | **Strategy Version:** Upgraded Live V3 (Defensive Circuit Breakers Active)
+**Execution Date:** 2026-12-03 20:20:02 | **Strategy Version:** Upgraded Live V3 (Defensive Circuit Breakers Active)
  
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $215,963.92 MXN
-* **Total Cash Balance:** $215,963.92 MXN (Parked compounding in Bondia sweep at 6.53% APR)
+* **Total Portfolio NAV:** $215,969.21 MXN
+* **Total Cash Balance:** $215,969.21 MXN (Parked compounding in Bondia sweep at 6.53% APR)
 * **Equity Exposure:** 0.0%
 * **Active Regime:** State 0 (Bull trend, low volatility detected on QQQ)
  
@@ -12,12 +12,12 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | ---: |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash reserves earned $0.3532 MXN sweep interest.
+* **[INTEREST ACCRUED]** Cash reserves earned $5.2939 MXN sweep interest.
 * No trades or rebalancing actions triggered in this interval.
 
 ## 4. Upgraded Asset Telemetry
   * Decoded Regime: HMM State 1 -> **Regime 0 (Bull trend, low volatility detected on QQQ)**
-  * QQQ Close: $674.25 USD (High: $674.87, Low: $663.42)
-  * QQQ Intraday VWAP: $671.87 USD
-  * QQQ Intraday ATR (14): $3.47 USD
-  * VWAP bands (1.0 * ATR): $668.40 to $675.34 USD
+  * QQQ Close: $672.10 USD (High: $675.47, Low: $663.42)
+  * QQQ Intraday VWAP: $672.33 USD
+  * QQQ Intraday ATR (14): $3.74 USD
+  * VWAP bands (1.0 * ATR): $668.59 to $676.08 USD

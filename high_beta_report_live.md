@@ -17,15 +17,15 @@
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
 | Ticker | Signal | Price | Beta | DCS MOS | MACD Status | SMA 100 Status | Evaluation Reason |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **AAPL** | AVOID / SELL | $345.27 | 0.56 | -70.4% | MACD: 1.9857 (Sig: 2.8773) | BULL | Low DCS margin of safety (-70.4% < 15%) |
-| **AMD** | AVOID / SELL | $490.30 | 3.31 | -93.0% | MACD: -20.9790 (Sig: -23.3168) | BEAR | Low DCS margin of safety (-93.0% < 15%) and Bear trend (Close <= SMA 100) |
-| **AMZN** | AVOID / SELL | $259.76 | 1.26 | -75.3% | MACD: 0.5206 (Sig: 0.3024) | BULL | Low DCS margin of safety (-75.3% < 15%) |
-| **AVGO** | AVOID / SELL | $343.68 | 2.09 | 183.4% | MACD: -1.4923 (Sig: -4.0854) | BEAR | Bear trend (Close <= SMA 100) |
-| **COST** | AVOID / SELL | $1,096.82 | -0.17 | -68.3% | MACD: 27.7799 (Sig: 30.2410) | BULL | Low DCS margin of safety (-68.3% < 15%) |
-| **GOOGL** | AVOID / SELL | $291.29 | 1.27 | -65.4% | MACD: -5.6428 (Sig: -9.2426) | BEAR | Low DCS margin of safety (-65.4% < 15%) and Bear trend (Close <= SMA 100) |
-| **JPM** | AVOID / SELL | $321.83 | 0.76 | -33.5% | MACD: -4.4217 (Sig: -4.2696) | BEAR | Low DCS margin of safety (-33.5% < 15%) and Bear trend (Close <= SMA 100) |
-| **META** | AVOID / SELL | $632.08 | 1.40 | -44.8% | MACD: -4.9375 (Sig: -11.4916) | BEAR | Low DCS margin of safety (-44.8% < 15%) and Bear trend (Close <= SMA 100) |
-| **MSFT** | AVOID / SELL | $469.09 | 0.91 | -64.0% | MACD: -12.4489 (Sig: -8.6692) | BEAR | Low DCS margin of safety (-64.0% < 15%) and Bear trend (Close <= SMA 100) |
-| **NFLX** | AVOID / SELL | $59.12 | 0.34 | 494.1% | MACD: -1.5837 (Sig: -1.9066) | BEAR | Bear trend (Close <= SMA 100) |
-| **NVDA** | AVOID / SELL | $151.18 | 2.42 | -78.1% | MACD: -13.1138 (Sig: -14.9110) | BEAR | Low DCS margin of safety (-78.1% < 15%) and Bear trend (Close <= SMA 100) |
-| **TSLA** | AVOID / SELL | $429.49 | 2.12 | -86.9% | MACD: 10.4760 (Sig: 5.0239) | BULL | Low DCS margin of safety (-86.9% < 15%) |
+| **AAPL** | AVOID / SELL | $346.15 | 0.57 | -70.3% | MACD: 2.0559 (Sig: 2.8913) | BULL | Low DCS margin of safety (-70.3% < 15%) |
+| **AMD** | AVOID / SELL | $492.23 | 3.30 | -93.0% | MACD: -20.8246 (Sig: -23.2860) | BEAR | Low DCS margin of safety (-93.0% < 15%) and Bear trend (Close <= SMA 100) |
+| **AMZN** | AVOID / SELL | $258.57 | 1.26 | -75.1% | MACD: 0.4252 (Sig: 0.2833) | BULL | Low DCS margin of safety (-75.1% < 15%) |
+| **AVGO** | AVOID / SELL | $342.73 | 2.09 | 185.2% | MACD: -1.5677 (Sig: -4.1004) | BEAR | Bear trend (Close <= SMA 100) |
+| **COST** | AVOID / SELL | $1,097.04 | -0.17 | -68.2% | MACD: 27.7971 (Sig: 30.2445) | BULL | Low DCS margin of safety (-68.2% < 15%) |
+| **GOOGL** | AVOID / SELL | $290.99 | 1.27 | -65.3% | MACD: -5.6663 (Sig: -9.2473) | BEAR | Low DCS margin of safety (-65.3% < 15%) and Bear trend (Close <= SMA 100) |
+| **JPM** | AVOID / SELL | $320.91 | 0.76 | -33.1% | MACD: -4.4953 (Sig: -4.2843) | BEAR | Low DCS margin of safety (-33.1% < 15%) and Bear trend (Close <= SMA 100) |
+| **META** | AVOID / SELL | $630.08 | 1.40 | -44.5% | MACD: -5.0972 (Sig: -11.5236) | BEAR | Low DCS margin of safety (-44.5% < 15%) and Bear trend (Close <= SMA 100) |
+| **MSFT** | AVOID / SELL | $467.35 | 0.91 | -63.8% | MACD: -12.5880 (Sig: -8.6970) | BEAR | Low DCS margin of safety (-63.8% < 15%) and Bear trend (Close <= SMA 100) |
+| **NFLX** | AVOID / SELL | $59.46 | 0.35 | 491.2% | MACD: -1.5565 (Sig: -1.9011) | BEAR | Bear trend (Close <= SMA 100) |
+| **NVDA** | AVOID / SELL | $149.66 | 2.42 | -77.8% | MACD: -13.2347 (Sig: -14.9351) | BEAR | Low DCS margin of safety (-77.8% < 15%) and Bear trend (Close <= SMA 100) |
+| **TSLA** | AVOID / SELL | $425.30 | 2.12 | -86.7% | MACD: 10.1418 (Sig: 4.9571) | BULL | Low DCS margin of safety (-86.7% < 15%) |

@@ -1,8 +1,8 @@
 {
-  "total_portfolio_value_usd": 169084.93894010695,
-  "total_cash_balance_usd": 150563.6061547332,
-  "gross_research_nav_usd": 169084.93894010695,
-  "last_updated": "2026-12-03 17:03:07",
+  "total_portfolio_value_usd": 169052.93603671892,
+  "total_cash_balance_usd": 150564.6050699369,
+  "gross_research_nav_usd": 169052.93603671892,
+  "last_updated": "2026-12-03 20:20:35",
   "usd_mxn_rate": 17.43,
   "reporting_scope": "independent paper books; composite strategies excluded to avoid double-counting",
   "history": [
@@ -3256,53 +3256,53 @@
     },
     {
       "date": "2026-12-03",
-      "nav_usd": 169084.93894010695,
-      "cash_usd": 150563.6061547332,
+      "nav_usd": 169052.93603671892,
+      "cash_usd": 150564.6050699369,
       "accounting_version": 2,
       "verified": false,
-      "s2_nav_usd": 7528.0755635625055,
+      "s2_nav_usd": 7537.382894989695,
       "s4_nav_usd": 108320.17,
-      "s8_nav_usd": 14042.98394339202,
-      "s12_nav_usd": 11458.427997705106,
-      "s14_nav_usd": 13867.644528689878,
-      "s15_nav_usd": 13867.636906757427
+      "s8_nav_usd": 14022.043649319634,
+      "s12_nav_usd": 11458.709122203098,
+      "s14_nav_usd": 13857.335458892027,
+      "s15_nav_usd": 13857.294911314466
     }
   ],
   "allocations": {
     "s2": {
-      "nav_usd": 7528.0755635625055,
-      "cash_usd": 2757.5582329317267,
-      "current_weight": 0.04452244895820728,
+      "nav_usd": 7537.382894989695,
+      "cash_usd": 2757.6265060240967,
+      "current_weight": 0.044585933091115006,
       "composite": false
     },
     "s4": {
       "nav_usd": 108320.17,
       "cash_usd": 108320.17,
-      "current_weight": 0.6406257747082313,
+      "current_weight": 0.6407470496488299,
       "composite": false
     },
     "s8": {
-      "nav_usd": 14042.98394339202,
-      "cash_usd": 2709.099254159495,
-      "current_weight": 0.08305283741662117,
+      "nav_usd": 14022.043649319634,
+      "cash_usd": 2709.166379804934,
+      "current_weight": 0.08294469163359573,
       "composite": false
     },
     "s12": {
-      "nav_usd": 11458.427997705106,
-      "cash_usd": 11458.427997705106,
-      "current_weight": 0.0677672894435849,
+      "nav_usd": 11458.709122203098,
+      "cash_usd": 11458.709122203098,
+      "current_weight": 0.06778178120322159,
       "composite": false
     },
     "s14": {
-      "nav_usd": 13867.644528689878,
-      "cash_usd": 12659.415141709696,
-      "current_weight": 0.08201584727544572,
+      "nav_usd": 13857.335458892027,
+      "cash_usd": 12659.706337693633,
+      "current_weight": 0.08197039213730167,
       "composite": false
     },
     "s15": {
-      "nav_usd": 13867.636906757427,
-      "cash_usd": 12658.935528227195,
-      "current_weight": 0.08201580219790956,
+      "nav_usd": 13857.294911314466,
+      "cash_usd": 12659.22672421113,
+      "current_weight": 0.08197015228593611,
       "composite": false
     }
   },
