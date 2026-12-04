@@ -1,10 +1,10 @@
 # Strategy 13: CARA Live Report
-**Execution:** 2026-12-03 20:52:01 | **Signal date:** 2026-12-02
+**Execution:** 2026-12-04 22:09:29 | **Signal date:** 2026-12-04
 
-* **NAV:** $220,974.57 MXN
-* **Cash MXN (Bondia):** $141,492.87 | **Cash USD:** $4,033.31 ($79,481.70 MXN) | **TQQQ:** $0.00 MXN
-* **Score CARA:** 1/3 (VIXts=1, Credito=0, Trend=0) | **Vol 20d:** 48.2%
-* **w_TQQQ:** actual 0.000 -> objetivo 0.000 | **Hedge USD:** ACTIVO (streak 17/3)
+* **NAV:** $221,435.91 MXN
+* **Cash MXN (Bondia):** $141,519.53 | **Cash USD:** $4,033.84 ($79,916.38 MXN) | **TQQQ:** $0.00 MXN
+* **Score CARA:** 0/3 (VIXts=0, Credito=0, Trend=0) | **Vol 20d:** 43.0%
+* **w_TQQQ:** actual 0.000 -> objetivo 0.000 | **Hedge USD:** ACTIVO (streak 18/3)
 
 ## Acciones
-* Senal de 2026-12-02 ya procesada; solo valuacion.
+* Dentro de bandas; sin operacion.

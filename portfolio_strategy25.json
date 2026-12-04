@@ -3,12 +3,21 @@
   "capital_injections": 0.0,
   "total_funded_capital": 199895.99,
   "nav": 198259.4,
-  "total_capital": 201700.15,
-  "cash_balance": 201700.15,
+  "total_capital": 201632.867,
+  "cash_balance": 165326.84,
   "holdings_value": 0.0,
   "net_trading_profit": -1636.59,
   "net_trading_return_pct": -0.82,
-  "holdings": [],
-  "last_updated": "2026-12-03 20:52:33",
-  "total_portfolio_value_mxn": 201700.15
+  "holdings": [
+    {
+      "ticker": "FEMSAUBD.MX",
+      "shares": 142.2037027424582,
+      "buy_price": 255.30999755859375,
+      "last_price": 255.30999755859375,
+      "peak_price": 255.30999755859375,
+      "trailing_armed": false
+    }
+  ],
+  "last_updated": "2026-12-04 22:09:59",
+  "total_portfolio_value_mxn": 201632.867
 }

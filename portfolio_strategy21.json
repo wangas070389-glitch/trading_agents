@@ -3,7 +3,7 @@
   "capital_injections": 0.0,
   "total_funded_capital": 199421.27,
   "nav": 190754.3,
-  "total_capital": 111654.37641455595,
+  "total_capital": 120595.55828874727,
   "cash_balance": 0.0,
   "holdings_value": 190754.3,
   "net_trading_profit": -8666.97,
@@ -13,9 +13,9 @@
       "ticker": "SQQQ",
       "shares": 136.0560773225865,
       "buy_price": 942.0934115209966,
-      "last_price": 820.6496807182339,
+      "last_price": 886.3665678293619,
       "target_weight": 1.0
     }
   ],
-  "last_updated": "2026-12-03 20:52:25"
+  "last_updated": "2026-12-04 22:09:51"
 }

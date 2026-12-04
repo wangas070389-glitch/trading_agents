@@ -397,4 +397,6 @@
 | 2026-12-03 | CASH_SWEEP | INTEREST | 1.0000 | $0.0708 | $+0.07 | Market | FILLED | USD Sweep interest |
 | 2026-12-03 | CASH_SWEEP | INTEREST | 1.0000 | $1.0548 | $+1.05 | Market | FILLED | USD Sweep interest |
 | 2026-12-03 | CASH_SWEEP | INTEREST | 1.0000 | $0.1713 | $+0.17 | Market | FILLED | USD Sweep interest |
+| 2026-12-04 | CASH_SWEEP | INTEREST | 1.0000 | $8.1052 | $+8.11 | Market | FILLED | USD Sweep interest |
+| 2026-12-04 | AMZN | SELL | 66.7520 | $254.5200 | $+16,988.02 | Market | FILLED | MACD crossover or Trend break exit |
 ---

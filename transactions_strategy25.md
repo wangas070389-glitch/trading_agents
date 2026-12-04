@@ -387,4 +387,6 @@
 | 2026-12-03 | BONDIA | INTEREST | 1.0000 | $0.3315 | $+0.33 | Market | FILLED | Sweep interest |
 | 2026-12-03 | BONDIA | INTEREST | 1.0000 | $4.9449 | $+4.94 | Market | FILLED | Sweep interest |
 | 2026-12-03 | BONDIA | INTEREST | 1.0000 | $0.8030 | $+0.80 | Market | FILLED | Sweep interest |
+| 2026-12-04 | BONDIA | INTEREST | 1.0000 | $37.9991 | $+38.00 | Market | FILLED | Sweep interest |
+| 2026-12-04 | FEMSAUBD.MX | BUY | 142.2037 | $255.3100 | $-36,411.31 | Market | FILLED | Golden MACD entry |
 ---

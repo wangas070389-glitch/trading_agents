@@ -1,9 +1,11 @@
 # Strategy 25 Live Status Report
 
-**Last Run:** 2026-12-03 20:52:33
-**Total Capital:** $201,700.15 MXN
-**Cash Balance:** $201,700.15 MXN
+**Last Run:** 2026-12-04 22:09:59
+**Total Capital:** $201,632.87 MXN
+**Cash Balance:** $165,326.84 MXN
 
 ## Current Holdings
 
-No active stock positions.
+| Ticker | Shares | Buy Price | Current Price | Return | Peak Price |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| FEMSAUBD.MX | 142.2037 | $255.31 | $255.31 | +0.00% | $255.31 |
