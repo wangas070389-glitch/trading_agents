@@ -2,9 +2,9 @@
 **Execution Date:** 2026-12-04 | **Strategy Version:** Alternative Assets Isolated V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $2,136,119.14 USD
-* **Total Cash Balance:** $1,843,500.22 USD
-* **Equity Exposure:** 13.7%
+* **Total Portfolio NAV:** $2,178,133.90 USD
+* **Total Cash Balance:** $1,885,514.98 USD
+* **Equity Exposure:** 13.4%
 * **Active Holdings Count:** 4 of 5 positions
 
 ## 2. Current Holdings
@@ -21,8 +21,8 @@
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
 | Ticker | Asset Type | Signal | Price | Indicator Diagnostics | Evaluation Reason |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **BTC-USD** | CRYPTO | SELL | $48,618.3281 | SMA 200: $71,042.42, MACD: -4615.5370, Signal: -4196.8287 | MACD cross down or bearish trend break |
-| **ETH-USD** | CRYPTO | SELL | $1,511.9500 | SMA 200: $2,085.84, MACD: -125.5735, Signal: -133.8661 | MACD cross down or bearish trend break |
+| **BTC-USD** | CRYPTO | SELL | $48,082.8516 | SMA 200: $71,039.75, MACD: -4658.2530, Signal: -4205.3719 | MACD cross down or bearish trend break |
+| **ETH-USD** | CRYPTO | SELL | $1,498.7000 | SMA 200: $2,085.77, MACD: -126.6305, Signal: -134.0775 | MACD cross down or bearish trend break |
 | **GLD** | COMMODITY | SELL | $346.9100 | SMA 100: $379.35, Donchian High: $380.18, Donchian Low: $313.96 | Breakout below 10-day low or bearish trend break |
 | **SLV** | COMMODITY | SELL | $41.7200 | SMA 100: $52.43, Donchian High: $48.32, Donchian Low: $34.48 | Breakout below 10-day low or bearish trend break |
 | **USO** | COMMODITY | SELL | $138.5800 | SMA 100: $142.10, Donchian High: $149.41, Donchian Low: $132.28 | Breakout below 10-day low or bearish trend break |

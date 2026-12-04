@@ -4,7 +4,7 @@
   "total_funded_capital": 202000.0,
   "nav": 203573.35,
   "total_capital": 211573.35,
-  "cash_balance": 47229.99,
+  "cash_balance": 47230.06,
   "holdings_value": 161789.42,
   "net_trading_profit": 1573.35,
   "net_trading_return_pct": 0.78,
@@ -54,6 +54,6 @@
       "payment_date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-04 22:08:41",
+  "last_updated": "2026-12-04 22:20:10",
   "last_rebalance_date": "2026-11-03"
 }

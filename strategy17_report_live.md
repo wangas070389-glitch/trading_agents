@@ -1,9 +1,9 @@
 # Strategy 17: FIBRAs Dynamic Income Execution Report
-**Execution Date:** 2026-12-04 22:09:40 | **Strategy Version:** Live V1
+**Execution Date:** 2026-12-04 22:20:43 | **Strategy Version:** Live V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $113,616.15 MXN
-* **Total Cash Balance:** $5,044.80 MXN (Parked in Bondia Compound at 6.53% APR)
+* **Total Portfolio NAV:** $113,616.16 MXN
+* **Total Cash Balance:** $5,044.81 MXN (Parked in Bondia Compound at 6.53% APR)
 * **FIBRA Equity Exposure:** 95.6%
 * **Days Since Last Rebalance:** 31 days
 
@@ -16,7 +16,7 @@
 | **FMTY14.MX** | 1587.03 | $15.41 | $16.74 | $26,566.89 | $1.14 MXN/sh (Annual: $1,809.21 MXN) | Ex: 2026-10-29 / Pay: N/A | 25.0% |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash accrued interest of $0.9641 MXN over 1.0538 days.
+* **[INTEREST ACCRUED]** Cash accrued interest of $0.0070 MXN over 0.0077 days.
 * No actions required today. Portfolio matches target weights and cash remains compounding.
 
 ## 4. FIBRA Evaluation Diagnostics (Signals Checked)

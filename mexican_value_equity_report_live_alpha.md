@@ -2,8 +2,8 @@
 **Execution Date:** 2026-12-04 | **Strategy Version:** DCF Alpha-Momentum Concentrated V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $117,112.16 MXN
-* **Total Cash Balance:** $46,912.04 MXN (Compounding in Bondia Cash at 11% APR)
+* **Total Portfolio NAV:** $117,112.23 MXN
+* **Total Cash Balance:** $46,912.11 MXN (Compounding in Bondia Cash at 11% APR)
 * **Equity Exposure:** 59.9%
 * **Days Since Last Rebalance:** 31 days
 

@@ -14,11 +14,11 @@
       "shares": 128.4347854261834,
       "buy_price": 934.632898804055,
       "last_price": 978.490000038757,
-      "bars_held": 11,
+      "bars_held": 12,
       "peak_price": 1067.4588827391417
     }
   ],
-  "last_updated": "2026-12-04 22:09:57",
+  "last_updated": "2026-12-04 22:20:53",
   "last_rebalance_date": "2026-11-19",
   "total_portfolio_value_mxn": 125672.15
 }

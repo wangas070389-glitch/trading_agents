@@ -323,11 +323,12 @@
 | 2026-12-03 | BONDIA | INTEREST | 1 | 1.1652 | +1.1652 | Market | FILLED | Bondia overnight yield on cash reserves for 0.1370 days. |
 | 2026-12-03 | BONDIA | INTEREST | 1 | 0.1852 | +0.1852 | Market | FILLED | Bondia overnight yield on cash reserves for 0.0218 days. |
 | 2026-12-04 | BONDIA | INTEREST | 1 | 8.9648 | +8.9648 | Market | FILLED | Bondia overnight yield on cash reserves for 1.0537 days. |
+| 2026-12-04 | BONDIA | INTEREST | 1 | 0.0679 | +0.0679 | Market | FILLED | Bondia overnight yield on cash reserves for 0.0080 days. |
 ---
 
 ## Portfolio Capital Reconciliation
 
 * **Initial Starting Capital (2026-06-03)**: 122,122.59 MXN
 * **Total Deployed Capital**: 68,023.26 MXN (58.1% invested)
-* **Unallocated Cash Reserves**: 46,912.04 MXN (40.1% cash)
-* **Current Portfolio Market Value**: 117,112.16 MXN (including cash)
+* **Unallocated Cash Reserves**: 46,912.11 MXN (40.1% cash)
+* **Current Portfolio Market Value**: 117,112.23 MXN (including cash)

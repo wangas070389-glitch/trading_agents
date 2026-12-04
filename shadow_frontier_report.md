@@ -1,5 +1,5 @@
 # Shadow Frontier — Live Track Record of the Allocation Layer
-**Generated:** 2026-12-04 22:10:05 | Inception: 2026-07-14 (143 calendar days) | Virtual capital: $100,000 USD
+**Generated:** 2026-12-04 22:20:59 | Inception: 2026-07-14 (143 calendar days) | Virtual capital: $100,000 USD
 **Weights (frozen):** efficient_frontier_report.md 2026-07-11 -- Risk Parity, hurdle-filtered (RECOMMENDED)
 
 This book paper-trades the recommended frontier allocation itself, marked
@@ -11,9 +11,9 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 ## 1. Promise vs. Realized
 | Metric | Backtest promise | Realized (live) |
 | :--- | ---: | ---: |
-| NAV | -- | $298,893.77 USD |
-| Return since inception | -- | +198.89% |
-| Ann. return | +14.67% | +507.67% |
+| NAV | -- | $298,900.70 USD |
+| Return since inception | -- | +198.90% |
+| Ann. return | +14.67% | +507.68% |
 | Ann. volatility | 6.66% | 70.24% |
 | Sharpe (Rf 6.53%) | +1.22 | +4.25 |
 | Max drawdown | -4.10% | -10.68% |
@@ -22,7 +22,7 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 | Sleeve | Target w | Current w | TR since inception | Last mark | Source |
 | :--- | ---: | ---: | ---: | :--- | :--- |
 | S1 Adaptive Value (BMV) | 5.4% | 5.4% | -1.63% | 2026-11-12 (stale 22d) | multi-strategy USD |
-| S2 MACD Systematic | 4.9% | 4.9% | +9.38% | 2026-12-03 | watchdog MXN/USD |
+| S2 MACD Systematic | 4.9% | 4.9% | +9.43% | 2026-12-04 | watchdog MXN/USD |
 | S4 US DCF Value-Growth | 4.5% | 4.5% | +1.77% | 2026-12-04 | multi-strategy USD |
 | S5 Alternatives | 25.0% | 25.0% | +1420.85% | 2026-11-12 (stale 22d) | multi-strategy USD |
 | S6 High-Beta Momentum | 13.5% | 13.5% | -0.02% | 2026-11-12 (stale 22d) | multi-strategy USD |
