@@ -1,8 +1,8 @@
 # Strategy 21: Shannon Entropy Live Execution Report
-**Execution Timestamp:** 2026-12-15 14:51:36 | **Strategy Version:** Live V1
+**Execution Timestamp:** 2026-12-15 15:14:52 | **Strategy Version:** Live V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $130,885.73 MXN
+* **Total Portfolio NAV:** $133,670.84 MXN
 * **Total Cash sweep Balance:** $0.00 MXN (Parked in Bondia compound at 6.53% APR)
 * **Equity Exposure:** 100.0%
 * **Asset Allocation Target:** SQQQ
@@ -11,7 +11,7 @@
 ## 2. Current Holdings
 | Ticker | Shares Held | Buy Price (USD) | Last Price (USD) | Market Value (USD) | Market Value (MXN) | Target Weight |
 | :--- | :---: | :---: | :---: | ---: | ---: | :---: |
-| **SQQQ** | 136.0561 | $47.40 | $48.40 | $6,585.11 | $130,885.73 | 100.0% |
+| **SQQQ** | 136.0561 | $47.40 | $49.43 | $6,725.24 | $133,670.84 | 100.0% |
 
 ## 3. Shannon Entropy Regime Estimates
 * **Rolling Normalized Shannon Entropy ($H_t^{norm}$):** 0.7216

@@ -490,4 +490,5 @@
 | 2026-12-04 | BONDIA | INTEREST | 1.00 | $0.07 | $+0.07 | Market | FILLED | Yield on cash for 0.0080 days. |
 | 2026-12-15 | BONDIA | INTEREST | 1.00 | $91.56 | $+91.56 | Market | FILLED | Yield on cash for 10.6879 days. |
 | 2026-12-15 | SPG | DIVIDEND | 11.05 | $45.68 | $+504.56 | Market | FILLED | Reinvested dividend paid on 2026-12-10 |
+| 2026-12-15 | BONDIA | INTEREST | 1.00 | $0.14 | $+0.14 | Market | FILLED | Yield on cash for 0.0161 days. |
 ---

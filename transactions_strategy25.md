@@ -392,4 +392,5 @@
 | 2026-12-04 | BONDIA | INTEREST | 1.0000 | $0.2242 | $+0.22 | Market | FILLED | Sweep interest |
 | 2026-12-15 | BONDIA | INTEREST | 1.0000 | $315.9115 | $+315.91 | Market | FILLED | Sweep interest |
 | 2026-12-15 | FEMSAUBD.MX | SELL | 142.2037 | $235.3500 | $+33,370.59 | Market | FILLED | MACD crossover or Trend break exit |
+| 2026-12-15 | BONDIA | INTEREST | 1.0000 | $0.5753 | $+0.58 | Market | FILLED | Sweep interest |
 ---
