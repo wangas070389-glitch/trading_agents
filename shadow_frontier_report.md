@@ -1,5 +1,5 @@
 # Shadow Frontier — Live Track Record of the Allocation Layer
-**Generated:** 2026-12-16 22:20:18 | Inception: 2026-07-14 (155 calendar days) | Virtual capital: $100,000 USD
+**Generated:** 2026-12-16 22:32:03 | Inception: 2026-07-14 (155 calendar days) | Virtual capital: $100,000 USD
 **Weights (frozen):** efficient_frontier_report.md 2026-07-11 -- Risk Parity, hurdle-filtered (RECOMMENDED)
 
 This book paper-trades the recommended frontier allocation itself, marked
@@ -11,9 +11,9 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 ## 1. Promise vs. Realized
 | Metric | Backtest promise | Realized (live) |
 | :--- | ---: | ---: |
-| NAV | -- | $297,110.00 USD |
-| Return since inception | -- | +197.11% |
-| Ann. return | +14.67% | +464.16% |
+| NAV | -- | $296,997.01 USD |
+| Return since inception | -- | +197.00% |
+| Ann. return | +14.67% | +463.90% |
 | Ann. volatility | 6.66% | 69.61% |
 | Sharpe (Rf 6.53%) | +1.22 | +4.18 |
 | Max drawdown | -4.10% | -10.68% |
@@ -22,12 +22,12 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 | Sleeve | Target w | Current w | TR since inception | Last mark | Source |
 | :--- | ---: | ---: | ---: | :--- | :--- |
 | S1 Adaptive Value (BMV) | 5.4% | 5.4% | -1.63% | 2026-11-12 (stale 34d) | multi-strategy USD |
-| S2 MACD Systematic | 4.9% | 4.8% | +6.20% | 2026-12-15 | watchdog MXN/USD |
+| S2 MACD Systematic | 4.9% | 4.8% | +5.37% | 2026-12-16 | watchdog MXN/USD |
 | S4 US DCF Value-Growth | 4.5% | 4.5% | +1.77% | 2026-12-16 | multi-strategy USD |
-| S5 Alternatives | 25.0% | 25.1% | +1420.85% | 2026-11-12 (stale 34d) | multi-strategy USD |
+| S5 Alternatives | 25.0% | 25.2% | +1420.85% | 2026-11-12 (stale 34d) | multi-strategy USD |
 | S6 High-Beta Momentum | 13.5% | 13.6% | -0.02% | 2026-11-12 (stale 34d) | multi-strategy USD |
 | S8 Dividend Quality | 11.8% | 11.5% | +14.91% | 2026-12-16 | multi-strategy USD |
-| S9 AI Regime Stat-Arb | 8.6% | 8.6% | -16.39% | 2026-11-12 (stale 34d) | multi-strategy USD |
+| S9 AI Regime Stat-Arb | 8.6% | 8.7% | -16.39% | 2026-11-12 (stale 34d) | multi-strategy USD |
 | S12 VTTL Trend+Vol | 5.3% | 5.3% | -5.26% | 2026-12-16 | multi-strategy USD |
 | S13 CARA Cross-Asset | 6.0% | 6.0% | +0.38% | 2026-11-12 (stale 34d) | multi-strategy USD |
 | S14 HEDGE Aggregator | 7.4% | 7.4% | +14.31% | 2026-12-16 | multi-strategy USD |

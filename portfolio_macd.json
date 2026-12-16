@@ -4,7 +4,7 @@
   "total_funded_capital": 120000.0,
   "nav": 118561.61,
   "total_capital": 118561.61,
-  "cash_balance": 48179.54,
+  "cash_balance": 48179.61,
   "holdings_value": 79167.96,
   "net_trading_profit": -1438.39,
   "net_trading_return_pct": -1.2,
@@ -53,7 +53,7 @@
       "ticker": "AMZN",
       "shares": 2,
       "buy_price": 4682.457812654728,
-      "last_price": 5000.458823309164,
+      "last_price": 4999.041928968509,
       "target_weight": 0.1,
       "hmm_state": 1,
       "peak_price": 5161.893440184649,
@@ -63,7 +63,7 @@
       "ticker": "GOOGL",
       "shares": 2,
       "buy_price": 5905.58,
-      "last_price": 5314.323715209961,
+      "last_price": 5312.817886352539,
       "target_weight": 0.1,
       "hmm_state": 1,
       "peak_price": 6560.139816972369,
@@ -80,5 +80,5 @@
       "trailing_armed": false
     }
   ],
-  "last_updated": "2026-12-16 22:19:01"
+  "last_updated": "2026-12-16 22:31:08"
 }

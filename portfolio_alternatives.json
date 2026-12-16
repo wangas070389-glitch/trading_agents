@@ -3,8 +3,8 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 101321.45,
   "nav": 105171.66,
-  "total_capital": 62386.91,
-  "cash_balance": 2006076.06,
+  "total_capital": 62682.41,
+  "cash_balance": 2046558.82,
   "holdings_value": 119726.18,
   "net_trading_profit": 3850.21,
   "net_trading_return_pct": 3.8,
@@ -35,7 +35,7 @@
       "ticker": "GBPUSD=X",
       "shares": 90983,
       "buy_price": 1.3370413780212402,
-      "last_price": 1.27524995803833,
+      "last_price": 1.2758194208145142,
       "peak_price": 1.3370413780212402,
       "armed": false,
       "target_weight": 0.15,
@@ -46,7 +46,7 @@
       "ticker": "EURUSD=X",
       "shares": 122175,
       "buy_price": 1.1445575952529907,
-      "last_price": 1.0675777196884155,
+      "last_price": 1.067463755607605,
       "peak_price": 1.1445575952529907,
       "armed": false,
       "target_weight": 0.15,
@@ -54,5 +54,5 @@
       "entry_date": "2026-09-22"
     }
   ],
-  "last_updated": "2026-12-16 22:19:06"
+  "last_updated": "2026-12-16 22:31:12"
 }

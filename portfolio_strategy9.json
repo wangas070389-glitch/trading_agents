@@ -3,8 +3,8 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 199916.02,
   "nav": 182199.53,
-  "total_capital": 169313.96,
-  "cash_balance": 29829.11,
+  "total_capital": 168913.73,
+  "cash_balance": 29829.15,
   "holdings_value": 0.0,
   "net_trading_profit": -17716.49,
   "net_trading_return_pct": -8.86,
@@ -13,8 +13,8 @@
       "ticker": "SPY",
       "shares": 10,
       "buy_price": 13908.15169196506,
-      "last_price": 13908.15169196506
+      "last_price": 13908.458413949236
     }
   ],
-  "last_updated": "2026-12-16 22:19:40"
+  "last_updated": "2026-12-16 22:31:36"
 }
