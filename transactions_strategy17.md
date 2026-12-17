@@ -314,4 +314,5 @@
 | 2026-12-16 | BONDIA | INTEREST | 1.00 | $0.01 | $+0.01 | Market | FILLED | Yield on cash for 0.0082 days. |
 | 2026-12-17 | BONDIA | INTEREST | 1.00 | $0.79 | $+0.79 | Market | FILLED | Yield on cash for 0.8639 days. |
 | 2026-12-17 | FMTY14.MX | DIVIDEND | 1587.03 | $0.07 | $+106.20 | Market | FILLED | Reinvested distribution paid on 2026-12-17 |
+| 2026-12-17 | BONDIA | INTEREST | 1.00 | $0.01 | $+0.01 | Market | FILLED | Yield on cash for 0.0119 days. |
 ---

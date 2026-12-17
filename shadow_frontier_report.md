@@ -1,5 +1,5 @@
 # Shadow Frontier — Live Track Record of the Allocation Layer
-**Generated:** 2026-12-17 19:16:04 | Inception: 2026-07-14 (156 calendar days) | Virtual capital: $100,000 USD
+**Generated:** 2026-12-17 19:33:22 | Inception: 2026-07-14 (156 calendar days) | Virtual capital: $100,000 USD
 **Weights (frozen):** efficient_frontier_report.md 2026-07-11 -- Risk Parity, hurdle-filtered (RECOMMENDED)
 
 This book paper-trades the recommended frontier allocation itself, marked
@@ -11,9 +11,9 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 ## 1. Promise vs. Realized
 | Metric | Backtest promise | Realized (live) |
 | :--- | ---: | ---: |
-| NAV | -- | $297,456.08 USD |
-| Return since inception | -- | +197.46% |
-| Ann. return | +14.67% | +462.00% |
+| NAV | -- | $297,602.47 USD |
+| Return since inception | -- | +197.60% |
+| Ann. return | +14.67% | +462.34% |
 | Ann. volatility | 6.66% | 69.28% |
 | Sharpe (Rf 6.53%) | +1.22 | +4.16 |
 | Max drawdown | -4.10% | -10.68% |
@@ -22,7 +22,7 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 | Sleeve | Target w | Current w | TR since inception | Last mark | Source |
 | :--- | ---: | ---: | ---: | :--- | :--- |
 | S1 Adaptive Value (BMV) | 5.4% | 5.4% | -1.63% | 2026-11-12 (stale 35d) | multi-strategy USD |
-| S2 MACD Systematic | 4.9% | 4.8% | +5.37% | 2026-12-16 | watchdog MXN/USD |
+| S2 MACD Systematic | 4.9% | 4.8% | +6.45% | 2026-12-17 | watchdog MXN/USD |
 | S4 US DCF Value-Growth | 4.5% | 4.5% | +1.77% | 2026-12-17 | multi-strategy USD |
 | S5 Alternatives | 25.0% | 25.1% | +1420.85% | 2026-11-12 (stale 35d) | multi-strategy USD |
 | S6 High-Beta Momentum | 13.5% | 13.6% | -0.02% | 2026-11-12 (stale 35d) | multi-strategy USD |
@@ -31,7 +31,7 @@ than corrupt it; rebalanced to targets on the first mark of each month.
 | S12 VTTL Trend+Vol | 5.3% | 5.3% | -5.25% | 2026-12-17 | multi-strategy USD |
 | S13 CARA Cross-Asset | 6.0% | 6.0% | +0.38% | 2026-11-12 (stale 35d) | multi-strategy USD |
 | S14 HEDGE Aggregator | 7.4% | 7.4% | +15.32% | 2026-12-17 | multi-strategy USD |
-| S15 TRACK Tracker | 7.6% | 7.7% | +15.32% | 2026-12-17 | multi-strategy USD |
+| S15 TRACK Tracker | 7.6% | 7.6% | +15.32% | 2026-12-17 | multi-strategy USD |
 | S17 FIBRAs Dynamic | 0.0% | 0.0% | +8.72% | 2026-11-12 (stale 35d) | multi-strategy USD |
 | S19 Particle Filter QQQ | 0.0% | 0.0% | -30.54% | 2026-11-12 (stale 35d) | multi-strategy USD |
 | S20 Hurst Exponent Dynamic | 0.0% | 0.0% | -5.34% | 2026-11-12 (stale 35d) | multi-strategy USD |
