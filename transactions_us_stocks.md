@@ -1253,6 +1253,11 @@
 | 2026-12-16 | NVDA | SELL-REJECTED | 94 | 123.28 | +11,588.32 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
 | 2026-12-16 | META | SELL-REJECTED | 32 | 677.91 | +21,693.12 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
 | 2026-12-16 | AMD | SELL-REJECTED | 31 | 454.45 | +14,087.95 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-17 | MSFT | SELL-REJECTED | 31 | 439.85 | +13,635.20 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-17 | NVDA | SELL-REJECTED | 94 | 138.01 | +12,972.95 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-17 | META | SELL-REJECTED | 32 | 706.15 | +22,596.80 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-17 | AMD | SELL-REJECTED | 31 | 500.43 | +15,513.32 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-17 | AVGO | BUY-REJECTED | 47 | 384.80 | +18,085.83 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
 ---
 
 
@@ -1260,7 +1265,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial Starting Capital**: $62,682.13 USD
-* **Total Deployed Capital**: $73,707.89 USD (-63.8% invested)
-* **Unallocated Cash Reserves**: $-193,170.91 USD (167.1% cash)
-* **Current Portfolio Market Value**: $-115,591.10 USD (including cash)
+* **Initial Starting Capital**: $72,756.39 USD
+* **Total Deployed Capital**: $73,707.89 USD (-64.0% invested)
+* **Unallocated Cash Reserves**: $-192,750.91 USD (167.4% cash)
+* **Current Portfolio Market Value**: $-115,171.10 USD (including cash)
