@@ -101,4 +101,5 @@
 | 2026-12-17 | BONDIA | INTEREST | 1.0000 | $21.41 | $+21.41 | Market | FILLED | Yield on cash for 0.8639 days. |
 | 2026-12-17 | BONDIA | INTEREST | 1.0000 | $0.30 | $+0.30 | Market | FILLED | Yield on cash for 0.0120 days. |
 | 2026-12-18 | BONDIA | INTEREST | 1.0000 | $24.46 | $+24.46 | Market | FILLED | Yield on cash for 0.9868 days. |
+| 2026-12-18 | BONDIA | INTEREST | 1.0000 | $0.31 | $+0.31 | Market | FILLED | Yield on cash for 0.0124 days. |
 ---

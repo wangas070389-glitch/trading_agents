@@ -1,6 +1,6 @@
 # Strategy 18: Efficient Frontier Allocation Execution Report
-**Execution Date:** 2026-12-18 19:14:19 | **Strategy Version:** Live V1
-* **Total Portfolio NAV:** $294,197.99 USD
+**Execution Date:** 2026-12-18 19:32:08 | **Strategy Version:** Live V1
+* **Total Portfolio NAV:** $295,422.36 USD
 * **Inception Date:** 2026-08-05 (135 calendar days elapsed)
 * **Virtual Capital Base:** $100,000.00 USD
 * **USD/MXN Rate:** 17.4300
@@ -8,26 +8,26 @@
 ## 1. Portfolio Performance Summary
 | Metric | Realized (live) |
 | :--- | ---: |
-| Return since inception | +194.20% |
-| Sharpe (Rf 6.53%) | +4.75 |
-| Realized Volatility (Ann.) | 75.77% |
+| Return since inception | +195.42% |
+| Sharpe (Rf 6.53%) | +4.77 |
+| Realized Volatility (Ann.) | 75.75% |
 | Max drawdown | -2.20% |
 
 ## 2. Current Allocations & Sleeves
 | Sleeve | Target weight | Current weight | TR since inception | Last mark date |
 | :--- | ---: | ---: | ---: | :--- |
 | S1 Alpha Growth (S1) | 4.5% | 4.5% | -3.54% | 2026-11-12 |
-| S2 MACD Systematic (S2) | 4.2% | 4.1% | +6.54% | 2026-12-17 |
+| S2 MACD Systematic (S2) | 4.2% | 4.2% | +8.76% | 2026-12-18 |
 | S4 US DCF Value-Growth (S4) | 3.9% | 3.9% | -0.08% | 2026-12-18 |
-| S5 Alternatives (S5) | 25.0% | 25.0% | +1188.69% | 2026-11-12 |
+| S5 Alternatives (S5) | 25.0% | 24.9% | +1188.69% | 2026-11-12 |
 | S6 High-Beta Momentum (S6) | 11.7% | 11.7% | -0.90% | 2026-11-12 |
-| S8 Dividend Quality (S8) | 9.4% | 9.1% | +11.42% | 2026-12-17 |
-| S9 AI Regime Stat-Arb (S9) | 7.4% | 7.5% | -10.46% | 2026-12-17 |
-| S12 VTTL Trend+Vol (S12) | 4.7% | 4.7% | -7.07% | 2026-12-17 |
-| S13 CARA Cross-Asset (S13) | 5.2% | 5.2% | +4.30% | 2026-12-17 |
-| S14 HEDGE Aggregator (S14) | 6.4% | 6.5% | +16.21% | 2026-12-17 |
-| S15 TRACK Tracker (S15) | 6.6% | 6.7% | +16.20% | 2026-12-17 |
-| S17 FIBRAs Dynamic (S17) | 11.0% | 11.0% | -1.13% | 2026-12-17 |
+| S8 Dividend Quality (S8) | 9.4% | 9.2% | +12.55% | 2026-12-18 |
+| S9 AI Regime Stat-Arb (S9) | 7.4% | 7.6% | -8.97% | 2026-12-18 |
+| S12 VTTL Trend+Vol (S12) | 4.7% | 4.7% | -7.05% | 2026-12-18 |
+| S13 CARA Cross-Asset (S13) | 5.2% | 5.2% | +4.69% | 2026-12-18 |
+| S14 HEDGE Aggregator (S14) | 6.4% | 6.5% | +17.02% | 2026-12-18 |
+| S15 TRACK Tracker (S15) | 6.6% | 6.7% | +17.02% | 2026-12-18 |
+| S17 FIBRAs Dynamic (S17) | 11.0% | 11.0% | -1.13% | 2026-12-18 |
 
 ## 3. Rebalances
 | Date | NAV | Max weight drift |

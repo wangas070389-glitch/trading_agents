@@ -3,7 +3,7 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 202000.0,
   "nav": 203736.04,
-  "total_capital": 249187.44,
+  "total_capital": 249248.28,
   "cash_balance": 166687.19,
   "holdings_value": 37048.85,
   "net_trading_profit": 1736.04,
@@ -14,12 +14,12 @@
       "side": "long",
       "shares": 19.75395066943326,
       "buy_price": 1281.131044248963,
-      "last_price": 1075.4206831613992
+      "last_price": 1076.067795223389
     }
   ],
-  "last_updated": "2026-12-18 19:13:45",
-  "cash_balance_mxn": 177550.65,
-  "cash_balance_usd": 2504.9948,
+  "last_updated": "2026-12-18 19:31:35",
+  "cash_balance_mxn": 177551.04,
+  "cash_balance_usd": 2504.9986,
   "expert_G": {
     "CASH_MXN": 0.01995019307271409,
     "QQQ_BH": -0.011169554759111529,

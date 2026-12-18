@@ -3,12 +3,12 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 202000.0,
   "nav": 204945.96,
-  "total_capital": 200259.6,
-  "cash_balance": 200259.6,
+  "total_capital": 200260.04,
+  "cash_balance": 200260.04,
   "holdings_value": 51902.41,
   "net_trading_profit": 2945.96,
   "net_trading_return_pct": 1.46,
   "holdings": [],
-  "last_updated": "2026-12-18 19:13:40",
+  "last_updated": "2026-12-18 19:31:28",
   "last_signal_date": "2026-12-17"
 }

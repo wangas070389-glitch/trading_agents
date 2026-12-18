@@ -1,9 +1,9 @@
 # Strategy 16: Multi-Asset HMM Swing Router Execution Report
-**Execution Date:** 2026-12-18 19:13:49 | **Strategy Version:** Router V2 (Hybrid Swing)
+**Execution Date:** 2026-12-18 19:31:39 | **Strategy Version:** Router V2 (Hybrid Swing)
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $218,098.65 MXN
-* **Total Cash Balance:** $218,098.65 MXN (Parked compounding in Bondia sweep at 6.53% APR)
+* **Total Portfolio NAV:** $218,099.13 MXN
+* **Total Cash Balance:** $218,099.13 MXN (Parked compounding in Bondia sweep at 6.53% APR)
 * **Equity Exposure:** 0.0%
 * **Active Target Index:** **SPY** (Regime: State 0 - Strongest decoded intraday trend state on SPY (Score: 0.026))
 
@@ -12,7 +12,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | ---: |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash reserves earned $38.4679 MXN sweep interest.
+* **[INTEREST ACCRUED]** Cash reserves earned $0.4816 MXN sweep interest.
 * No trades or rebalancing actions triggered in this 30-minute interval.
 
 ## 4. Multi-Asset HMM Telemetry
@@ -22,5 +22,5 @@
   * **SOXX:** State 0 (Trend Score: 0.001)
   * **IWM:** State 0 (Trend Score: 0.024)
 * Active Telemetry (SPY):
-  * Base Price: $726.09 USD | ATR (14): 4.07
-  * VWAP: $725.54 USD (Lower: $719.44 | Upper: $731.65)
+  * Base Price: $726.07 USD | ATR (14): 3.92
+  * VWAP: $725.56 USD (Lower: $719.68 | Upper: $731.43)

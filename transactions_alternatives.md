@@ -208,6 +208,8 @@
 | 2026-12-17 | USO | SELL-REJECTED | 164.0000 | $136.3600 | $0.00 | $22,363.04 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
 | 2026-12-18 | DBA | SELL-REJECTED | 733.0000 | $26.2400 | $0.00 | $19,233.92 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
 | 2026-12-18 | USO | SELL-REJECTED | 164.0000 | $136.6650 | $0.00 | $22,413.06 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
+| 2026-12-18 | DBA | SELL-REJECTED | 733.0000 | $26.2450 | $0.00 | $19,237.59 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
+| 2026-12-18 | USO | SELL-REJECTED | 164.0000 | $136.1750 | $0.00 | $22,332.70 | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders |
 ---
 
 
@@ -215,7 +217,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial + Inflow Capital**: $78,008.70 USD
-* **Total Deployed Capital**: $301,793.24 USD (12.3% invested)
-* **Unallocated Cash Reserves**: $2,170,735.08 USD (88.3% cash)
-* **Current Portfolio Market Value**: $2,459,296.90 USD (including cash)
+* **Initial + Inflow Capital**: $78,030.48 USD
+* **Total Deployed Capital**: $301,793.24 USD (12.1% invested)
+* **Unallocated Cash Reserves**: $2,212,184.81 USD (88.5% cash)
+* **Current Portfolio Market Value**: $2,500,657.45 USD (including cash)
