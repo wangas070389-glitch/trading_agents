@@ -1,26 +1,26 @@
 # Strategy 16: Multi-Asset HMM Swing Router Execution Report
-**Execution Date:** 2026-12-17 19:32:54 | **Strategy Version:** Router V2 (Hybrid Swing)
+**Execution Date:** 2026-12-18 19:13:49 | **Strategy Version:** Router V2 (Hybrid Swing)
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $218,060.18 MXN
-* **Total Cash Balance:** $218,060.18 MXN (Parked compounding in Bondia sweep at 6.53% APR)
+* **Total Portfolio NAV:** $218,098.65 MXN
+* **Total Cash Balance:** $218,098.65 MXN (Parked compounding in Bondia sweep at 6.53% APR)
 * **Equity Exposure:** 0.0%
-* **Active Target Index:** **QQQ** (Regime: State 0 - Strongest decoded intraday trend state on QQQ (Score: 0.032))
+* **Active Target Index:** **SPY** (Regime: State 0 - Strongest decoded intraday trend state on SPY (Score: 0.026))
 
 ## 2. Current Holdings
 | Ticker | Type | Side | Shares | Buy Price (MXN) | Last Price (MXN) | Market Value (MXN) |
 | :--- | :---: | :---: | :---: | :---: | :---: | ---: |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash reserves earned $0.4635 MXN sweep interest.
+* **[INTEREST ACCRUED]** Cash reserves earned $38.4679 MXN sweep interest.
 * No trades or rebalancing actions triggered in this 30-minute interval.
 
 ## 4. Multi-Asset HMM Telemetry
 * Decoded Regimes:
-  * **QQQ:** State 0 (Trend Score: 0.032)
-  * **SPY:** State 2 (Trend Score: -0.500)
-  * **SOXX:** State 2 (Trend Score: -0.500)
-  * **IWM:** State 2 (Trend Score: -0.500)
-* Active Telemetry (QQQ):
-  * Base Price: $663.14 USD | ATR (14): 5.70
-  * VWAP: $662.10 USD (Lower: $653.55 | Upper: $670.65)
+  * **QQQ:** State 0 (Trend Score: 0.010)
+  * **SPY:** State 0 (Trend Score: 0.026)
+  * **SOXX:** State 0 (Trend Score: 0.001)
+  * **IWM:** State 0 (Trend Score: 0.024)
+* Active Telemetry (SPY):
+  * Base Price: $726.09 USD | ATR (14): 4.07
+  * VWAP: $725.54 USD (Lower: $719.44 | Upper: $731.65)

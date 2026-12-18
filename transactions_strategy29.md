@@ -383,4 +383,5 @@
 | 2026-12-16 | BONDIA | INTEREST | 1.0000 | $0.3033 | $+0.30 | Market | FILLED | Sweep interest |
 | 2026-12-17 | BONDIA | INTEREST | 1.0000 | $32.0579 | $+32.06 | Market | FILLED | Sweep interest |
 | 2026-12-17 | BONDIA | INTEREST | 1.0000 | $0.4456 | $+0.45 | Market | FILLED | Sweep interest |
+| 2026-12-18 | BONDIA | INTEREST | 1.0000 | $36.6223 | $+36.62 | Market | FILLED | Sweep interest |
 ---

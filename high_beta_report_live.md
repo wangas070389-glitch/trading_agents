@@ -1,5 +1,5 @@
 # Isolated High-Beta Value-Momentum Execution Report
-**Execution Date:** 2026-12-17 | **Strategy Version:** Upgraded High-Beta V1
+**Execution Date:** 2026-12-18 | **Strategy Version:** Upgraded High-Beta V1
 
 ## 1. Portfolio Summary
 * **Total Portfolio NAV:** $106,542.37 USD
@@ -17,15 +17,15 @@
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
 | Ticker | Signal | Price | Beta | DCS MOS | MACD Status | SMA 100 Status | Evaluation Reason |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **AAPL** | AVOID / SELL | $328.78 | 0.57 | -68.3% | MACD: -4.4612 (Sig: -1.4271) | BEAR | Low DCS margin of safety (-68.3% < 15%) and Bear trend (Close <= SMA 100) |
-| **AMD** | AVOID / SELL | $499.39 | 3.30 | -93.0% | MACD: -13.8262 (Sig: -21.0348) | BEAR | Low DCS margin of safety (-93.0% < 15%) and Bear trend (Close <= SMA 100) |
-| **AMZN** | AVOID / SELL | $258.97 | 1.23 | -74.9% | MACD: -0.9039 (Sig: -0.6809) | BULL | Low DCS margin of safety (-74.9% < 15%) |
-| **AVGO** | WATCH | $383.68 | 1.97 | 149.0% | MACD: 7.3443 (Sig: 0.9185) | BULL | Bull trend and healthy DCS (149.0%), but waiting for MACD Cross |
-| **COST** | AVOID / SELL | $1,014.96 | -0.12 | -65.0% | MACD: -1.7224 (Sig: 11.4778) | BULL | Low DCS margin of safety (-65.0% < 15%) |
-| **GOOGL** | AVOID / SELL | $279.92 | 1.28 | -63.5% | MACD: -7.0266 (Sig: -6.9875) | BEAR | Low DCS margin of safety (-63.5% < 15%) and Bear trend (Close <= SMA 100) |
-| **JPM** | AVOID / SELL | $300.36 | 0.78 | -27.1% | MACD: -9.5355 (Sig: -7.7773) | BEAR | Low DCS margin of safety (-27.1% < 15%) and Bear trend (Close <= SMA 100) |
-| **META** | AVOID / SELL | $703.90 | 1.34 | -49.8% | MACD: 12.3930 (Sig: 4.9176) | BULL | Low DCS margin of safety (-49.8% < 15%) |
-| **MSFT** | AVOID / SELL | $438.68 | 0.96 | -60.9% | MACD: -21.4975 (Sig: -18.4982) | BEAR | Low DCS margin of safety (-60.9% < 15%) and Bear trend (Close <= SMA 100) |
-| **NFLX** | AVOID / SELL | $60.55 | 0.40 | 484.4% | MACD: -0.8339 (Sig: -1.1503) | BEAR | Bear trend (Close <= SMA 100) |
-| **NVDA** | AVOID / SELL | $137.38 | 2.51 | -75.6% | MACD: -13.6865 (Sig: -14.7659) | BEAR | Low DCS margin of safety (-75.6% < 15%) and Bear trend (Close <= SMA 100) |
-| **TSLA** | AVOID / SELL | $372.97 | 2.00 | -84.7% | MACD: -5.9132 (Sig: -3.2185) | BULL | Low DCS margin of safety (-84.7% < 15%) |
+| **AAPL** | AVOID / SELL | $337.74 | 0.57 | -69.2% | MACD: -4.1952 (Sig: -1.9813) | BULL | Low DCS margin of safety (-69.2% < 15%) |
+| **AMD** | AVOID / SELL | $514.37 | 3.28 | -93.2% | MACD: -6.7751 (Sig: -18.0834) | BULL | Low DCS margin of safety (-93.2% < 15%) |
+| **AMZN** | AVOID / SELL | $266.27 | 1.23 | -75.6% | MACD: 0.1127 (Sig: -0.5163) | BULL | Low DCS margin of safety (-75.6% < 15%) |
+| **AVGO** | WATCH | $390.92 | 1.97 | 142.9% | MACD: 10.8453 (Sig: 2.9723) | BULL | Bull trend and healthy DCS (142.9%), but waiting for MACD Cross |
+| **COST** | AVOID / SELL | $1,038.58 | -0.11 | -65.9% | MACD: -2.0541 (Sig: 8.8319) | BULL | Low DCS margin of safety (-65.9% < 15%) |
+| **GOOGL** | AVOID / SELL | $282.92 | 1.26 | -63.9% | MACD: -5.9333 (Sig: -6.7766) | BEAR | Low DCS margin of safety (-63.9% < 15%) and Bear trend (Close <= SMA 100) |
+| **JPM** | AVOID / SELL | $305.06 | 0.78 | -28.4% | MACD: -8.7776 (Sig: -7.9704) | BEAR | Low DCS margin of safety (-28.4% < 15%) and Bear trend (Close <= SMA 100) |
+| **META** | AVOID / SELL | $714.02 | 1.34 | -50.5% | MACD: 15.6792 (Sig: 7.0686) | BULL | Low DCS margin of safety (-50.5% < 15%) |
+| **MSFT** | AVOID / SELL | $450.85 | 0.97 | -62.0% | MACD: -19.6214 (Sig: -18.7163) | BEAR | Low DCS margin of safety (-62.0% < 15%) and Bear trend (Close <= SMA 100) |
+| **NFLX** | AVOID / SELL | $61.82 | 0.41 | 468.3% | MACD: -0.6237 (Sig: -1.0459) | BEAR | Bear trend (Close <= SMA 100) |
+| **NVDA** | AVOID / SELL | $138.90 | 2.50 | -75.9% | MACD: -12.1937 (Sig: -14.2464) | BEAR | Low DCS margin of safety (-75.9% < 15%) and Bear trend (Close <= SMA 100) |
+| **TSLA** | AVOID / SELL | $388.79 | 1.99 | -85.3% | MACD: -3.8891 (Sig: -3.3136) | BULL | Low DCS margin of safety (-85.3% < 15%) |

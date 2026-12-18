@@ -3,11 +3,20 @@
   "capital_injections": 0.0,
   "total_funded_capital": 100000.16,
   "nav": 102106.04,
-  "total_capital": 95785.96,
-  "cash_balance": 95785.96,
+  "total_capital": 95795.8728,
+  "cash_balance": 78554.4,
   "holdings_value": 56333.75,
   "net_trading_profit": 2105.88,
   "net_trading_return_pct": 2.11,
-  "holdings": [],
-  "last_updated": "2026-12-17 19:33:20"
+  "holdings": [
+    {
+      "ticker": "AMZN",
+      "shares": 64.78590344441656,
+      "buy_price": 266.1300048828125,
+      "last_price": 266.1300048828125,
+      "peak_price": 266.1300048828125,
+      "trailing_armed": false
+    }
+  ],
+  "last_updated": "2026-12-18 19:14:17"
 }

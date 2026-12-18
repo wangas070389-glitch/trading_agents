@@ -407,4 +407,6 @@
 | 2026-12-16 | CASH_SWEEP | INTEREST | 1.0000 | $0.0964 | $+0.10 | Market | FILLED | USD Sweep interest |
 | 2026-12-17 | CASH_SWEEP | INTEREST | 1.0000 | $10.1940 | $+10.19 | Market | FILLED | USD Sweep interest |
 | 2026-12-17 | CASH_SWEEP | INTEREST | 1.0000 | $0.1418 | $+0.14 | Market | FILLED | USD Sweep interest |
+| 2026-12-18 | CASH_SWEEP | INTEREST | 1.0000 | $11.6449 | $+11.64 | Market | FILLED | USD Sweep interest |
+| 2026-12-18 | AMZN | BUY | 64.7859 | $266.1300 | $-17,243.20 | Market | FILLED | Golden MACD US entry |
 ---
