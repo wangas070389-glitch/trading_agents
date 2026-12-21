@@ -1,9 +1,9 @@
 # Strategy 11: CCI-ADX Twin Strategy Execution Report
-**Execution Date:** 2026-12-18 19:31:26 | **Strategy Version:** Twin V1
+**Execution Date:** 2026-12-21 22:13:16 | **Strategy Version:** Twin V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $219,964.62 MXN
-* **Total Cash Balance:** $219,964.62 MXN (Parked compounding in Bondia sweep at 6.53% APR)
+* **Total Portfolio NAV:** $220,087.02 MXN
+* **Total Cash Balance:** $220,087.02 MXN (Parked compounding in Bondia sweep at 6.53% APR)
 * **Equity Exposure:** 0.0%
 * **Active Regime:** State 0 (Bull trend, low volatility detected on QQQ)
 
@@ -12,11 +12,11 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | ---: |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash reserves earned $$0.0486 MXN sweep interest.
-* SETTLED LONG reversion at direct CCI zero mark. Cash credited: $197,978.64 MXN.
+* **[INTEREST ACCRUED]** Cash reserves earned $$122.3964 MXN sweep interest.
+* No trades or rebalancing actions triggered in this 30-minute interval.
 
 ## 4. CCI-ADX Telemetry
   * Decoded Regime: HMM State 0 -> **Regime 0 (Bull trend, low volatility detected on QQQ)**
-  * QQQ Close: $675.86 USD
-  * TQQQ CCI (10): 80.9 | ADX (7): 99.7
-  * SQQQ CCI (10): -80.5 | ADX (7): 99.4
+  * QQQ Close: $678.00 USD
+  * TQQQ CCI (10): 166.3 | ADX (7): 90.9
+  * SQQQ CCI (10): -164.7 | ADX (7): 91.5

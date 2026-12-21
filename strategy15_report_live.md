@@ -1,16 +1,16 @@
 # Strategy 15: TRACK Live Report
-**Execution:** 2026-12-18 19:31:35 | **Signal date:** 2026-12-17 | **alpha:** 1/252
+**Execution:** 2026-12-21 22:13:23 | **Signal date:** 2026-12-21 | **alpha:** 1/252
 
-* **NAV:** $249,256.90 MXN | Cash MXN $177,555.66 | Cash USD $2,504.25 | TQQQ $21,266.84
-* **Objetivo mezclado:** w_TQQQ=0.080, f_USD=0.226
+* **NAV:** $248,995.44 MXN | Cash MXN $185,213.08 | Cash USD $2,505.21 | TQQQ $13,800.84
+* **Objetivo mezclado:** w_TQQQ=0.055, f_USD=0.226
 
 ## Pesos fixed-share (piso garantizado alpha/N = 0.066%)
-* CASH_USD: **16.8%** (G=+0.1280)
-* CARA: **16.7%** (G=+0.0429)
-* CASH_MXN: **16.7%** (G=+0.0200)
-* TSMOM: **16.7%** (G=+0.0176)
-* VTTL: **16.6%** (G=-0.0056)
-* QQQ_BH: **16.6%** (G=-0.0165)
+* CASH_USD: **16.8%** (G=+0.1295)
+* CARA: **16.7%** (G=+0.0437)
+* CASH_MXN: **16.7%** (G=+0.0202)
+* TSMOM: **16.7%** (G=+0.0181)
+* VTTL: **16.6%** (G=-0.0053)
+* QQQ_BH: **16.6%** (G=-0.0159)
 
 ## Acciones
-* Senal ya procesada; solo valuacion.
+* SELL 6.9913 TQQQ
