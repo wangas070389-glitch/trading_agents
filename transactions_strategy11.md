@@ -538,4 +538,5 @@
 | 2026-12-18 | BONDIA | INTEREST | 1.0000 | $0.0486 | $0.00 | $0.05 | Accrued interest on sweep balance |
 | 2026-12-18 | TQQQ | SETTLE_LONG_CCI_ZERO | 183.9687 | $1076.1542 | $0.00 | $197,978.64 | Direct CCI returned to zero line |
 | 2026-12-21 | BONDIA | INTEREST | 1.0000 | $122.3964 | $0.00 | $122.40 | Accrued interest on sweep balance |
+| 2026-12-21 | BONDIA | INTEREST | 1.0000 | $0.3189 | $0.00 | $0.32 | Accrued interest on sweep balance |
 ---

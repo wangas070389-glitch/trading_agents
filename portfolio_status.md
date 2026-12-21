@@ -1,5 +1,5 @@
 # PORTFOLIO PERFORMANCE MONITOR
-**Status Check Time:** 2026-12-21 22:12:23
+**Status Check Time:** 2026-12-21 22:23:41
 
 ## 1. Current Holdings Value
 | Ticker | Shares Held | Buy Price (MXN) | Current Price (MXN) | Market Value (MXN) | Unrealized P/L | P/L % | DCS | HMM State | Target Weight |
@@ -9,10 +9,10 @@
 | WALMEX.MX | 696.030837920285 | 50.44 | 48.79 | 33,959.34 | **-1,148.45** | **-3.27%** | 0.2299 | Sideways | 30.0% |
 
 * **Current Market Value of Shares**: 61,579.46 MXN (56.7% allocation)
-* **Bondia Cash Routing Reserves (6.53% APR)**: 47,056.83 MXN (43.3% cash reserve)
-* **Total Portfolio Value**: **108,636.29 MXN**
-* **Total Unrealized Profit/Loss**: **-13,486.30 MXN (-11.04%)**
+* **Bondia Cash Routing Reserves (6.53% APR)**: 47,056.90 MXN (43.3% cash reserve)
+* **Total Portfolio Value**: **108,636.36 MXN**
+* **Total Unrealized Profit/Loss**: **-13,486.23 MXN (-11.04%)**
 
 ## 2. Active Cash Routing & Yield Generation
-* Overnight interest accrued in this step: **+26.5516 MXN** (for 3.1125 days elapsed)
+* Overnight interest accrued in this step: **+0.0663 MXN** (for 0.0078 days elapsed)
 * Expected daily interest accrual at 6.53% APR: **+8.5356 MXN**

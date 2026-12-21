@@ -1,9 +1,9 @@
 # Strategy 20: Hurst Exponent & FBM Live Execution Report
-**Execution Timestamp:** 2026-12-21 22:13:39 | **Strategy Version:** Live V1
+**Execution Timestamp:** 2026-12-21 22:25:23 | **Strategy Version:** Live V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $179,231.08 MXN
-* **Total Cash sweep Balance:** $179,231.08 MXN (Parked in Bondia compound at 6.53% APR)
+* **Total Portfolio NAV:** $179,231.34 MXN
+* **Total Cash sweep Balance:** $179,231.34 MXN (Parked in Bondia compound at 6.53% APR)
 * **Equity Exposure:** 0.0%
 * **Asset Allocation Target:** CASH
 * **USD/MXN Exchange Rate:** 19.9510
@@ -19,5 +19,5 @@
 * **Trend Direction:** BEARISH (SMA 50 <= 120)
 
 ## 4. Today's Execution Logs
-* **[INTEREST]** Cash sweep accrued yield of $99.6748 MXN.
+* **[INTEREST]** Cash sweep accrued yield of $0.2614 MXN.
 * Hold current position in **CASH**; no transition trades required.

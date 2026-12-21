@@ -3,7 +3,7 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 202000.0,
   "nav": 203737.9,
-  "total_capital": 248995.44,
+  "total_capital": 248995.75,
   "cash_balance": 166675.97,
   "holdings_value": 37061.93,
   "net_trading_profit": 1737.9,
@@ -17,9 +17,9 @@
       "last_price": 1081.1446741777036
     }
   ],
-  "last_updated": "2026-12-21 22:13:25",
-  "cash_balance_mxn": 185213.08,
-  "cash_balance_usd": 2505.2135,
+  "last_updated": "2026-12-21 22:25:08",
+  "cash_balance_mxn": 185213.35,
+  "cash_balance_usd": 2505.216,
   "expert_weights": {
     "CASH_MXN": 0.16656548444501432,
     "QQQ_BH": 0.16627818986171125,
