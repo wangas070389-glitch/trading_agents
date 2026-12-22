@@ -478,4 +478,5 @@
 | 2026-12-21 | BONDIA | INTEREST | 1.0000 | $111.4325 | $0.00 | Sweep interest |
 | 2026-12-21 | BONDIA | INTEREST | 1.0000 | $0.2908 | $0.00 | Sweep interest |
 | 2026-12-22 | BONDIA | INTEREST | 1.0000 | $33.0164 | $0.00 | Sweep interest |
+| 2026-12-22 | BONDIA | INTEREST | 1.0000 | $0.2620 | $0.00 | Sweep interest |
 ---

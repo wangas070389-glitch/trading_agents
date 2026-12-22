@@ -1,9 +1,9 @@
 # Strategy 27 Live Status Report
 
-**Last Run:** 2026-12-22 20:32:46
-**Current Regime:** Chop/Mean Reverting (Hurst: 0.1795)
-**Total Capital:** $205,834.05 MXN
-**Cash Balance:** $205,834.05 MXN
+**Last Run:** 2026-12-22 20:43:11
+**Current Regime:** Chop/Mean Reverting (Hurst: 0.1797)
+**Total Capital:** $205,834.32 MXN
+**Cash Balance:** $205,834.32 MXN
 
 ## Current Holdings
 

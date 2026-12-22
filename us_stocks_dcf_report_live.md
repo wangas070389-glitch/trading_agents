@@ -17,15 +17,15 @@
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
 | Ticker | Signal | Price | DCS Conviction | Intrinsic Value | SMA 100 Trend | SMA 20 Trend (DCA) | Evaluation Reason |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **AAPL** | SELL / AVOID | $341.77 | -0.697 | $103.54 | BULL | BEAR | Low conviction (DCS=-0.697 < 0.15) |
-| **AMD** | SELL / AVOID | $470.51 | -0.926 | $34.75 | BEAR | BULL | Low conviction (DCS=-0.926 < 0.15) and Bear trend (Close <= SMA 100) |
-| **AMZN** | SELL / AVOID | $272.19 | -0.762 | $64.68 | BULL | BULL | Low conviction (DCS=-0.762 < 0.15) |
-| **AVGO** | BUY / HOLD | $388.36 | 1.440 | $947.59 | BULL | BULL | Strong conviction (DCS=1.440) and bull trend (Close > SMA 100) |
-| **COST** | SELL / AVOID | $1,048.33 | -0.664 | $352.69 | BULL | BEAR | Low conviction (DCS=-0.664 < 0.15) |
-| **GOOGL** | SELL / AVOID | $289.46 | -0.648 | $101.82 | BEAR | BULL | Low conviction (DCS=-0.648 < 0.15) and Bear trend (Close <= SMA 100) |
-| **JPM** | SELL / AVOID | $307.21 | -0.292 | $217.36 | BEAR | BEAR | Low conviction (DCS=-0.292 < 0.15) and Bear trend (Close <= SMA 100) |
-| **META** | SELL / AVOID | $731.93 | -0.519 | $351.99 | BULL | BULL | Low conviction (DCS=-0.519 < 0.15) |
-| **MSFT** | SELL / AVOID | $457.40 | -0.627 | $170.70 | BEAR | BEAR | Low conviction (DCS=-0.627 < 0.15) and Bear trend (Close <= SMA 100) |
-| **NFLX** | SELL / AVOID | $63.30 | 4.490 | $347.52 | BEAR | BULL | Bear trend (Close <= SMA 100) |
-| **NVDA** | SELL / AVOID | $135.00 | -0.752 | $33.42 | BEAR | BEAR | Low conviction (DCS=-0.752 < 0.15) and Bear trend (Close <= SMA 100) |
-| **TSLA** | SELL / AVOID | $391.76 | -0.855 | $56.80 | BULL | BULL | Low conviction (DCS=-0.855 < 0.15) |
+| **AAPL** | SELL / AVOID | $342.30 | -0.698 | $103.54 | BULL | BEAR | Low conviction (DCS=-0.698 < 0.15) |
+| **AMD** | SELL / AVOID | $472.28 | -0.926 | $34.75 | BEAR | BULL | Low conviction (DCS=-0.926 < 0.15) and Bear trend (Close <= SMA 100) |
+| **AMZN** | SELL / AVOID | $272.39 | -0.763 | $64.68 | BULL | BULL | Low conviction (DCS=-0.763 < 0.15) |
+| **AVGO** | BUY / HOLD | $388.95 | 1.435 | $947.15 | BULL | BULL | Strong conviction (DCS=1.435) and bull trend (Close > SMA 100) |
+| **COST** | SELL / AVOID | $1,047.23 | -0.663 | $352.70 | BULL | BEAR | Low conviction (DCS=-0.663 < 0.15) |
+| **GOOGL** | SELL / AVOID | $289.79 | -0.649 | $101.82 | BEAR | BULL | Low conviction (DCS=-0.649 < 0.15) and Bear trend (Close <= SMA 100) |
+| **JPM** | SELL / AVOID | $307.42 | -0.293 | $217.35 | BEAR | BEAR | Low conviction (DCS=-0.293 < 0.15) and Bear trend (Close <= SMA 100) |
+| **META** | SELL / AVOID | $731.84 | -0.519 | $351.99 | BULL | BULL | Low conviction (DCS=-0.519 < 0.15) |
+| **MSFT** | SELL / AVOID | $457.56 | -0.627 | $170.70 | BEAR | BEAR | Low conviction (DCS=-0.627 < 0.15) and Bear trend (Close <= SMA 100) |
+| **NFLX** | SELL / AVOID | $63.29 | 4.491 | $347.52 | BEAR | BULL | Bear trend (Close <= SMA 100) |
+| **NVDA** | SELL / AVOID | $134.92 | -0.752 | $33.42 | BEAR | BEAR | Low conviction (DCS=-0.752 < 0.15) and Bear trend (Close <= SMA 100) |
+| **TSLA** | SELL / AVOID | $392.13 | -0.855 | $56.79 | BULL | BULL | Low conviction (DCS=-0.855 < 0.15) |
