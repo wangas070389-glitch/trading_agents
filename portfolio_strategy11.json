@@ -3,11 +3,21 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 202106.5,
   "nav": 212803.02,
-  "total_capital": 220123.9,
-  "cash_balance": 220123.9,
+  "total_capital": 220162.34,
+  "cash_balance": 22016.23,
   "holdings_value": 0.0,
   "net_trading_profit": 10696.52,
   "net_trading_return_pct": 5.29,
-  "holdings": [],
-  "last_updated": "2026-12-22 20:42:44"
+  "holdings": [
+    {
+      "ticker": "TQQQ",
+      "side": "long",
+      "shares": 187.17292262229643,
+      "buy_price": 1058.625912466232,
+      "last_price": 1058.625912466232,
+      "peak_price": 53.26499938964844,
+      "allocated": 198146.106
+    }
+  ],
+  "last_updated": "2026-12-23 20:09:10"
 }

@@ -4,7 +4,7 @@
   "total_funded_capital": 101000.0,
   "nav": 101000.0,
   "total_capital": 105000.0,
-  "cash_balance": 5167.53,
+  "cash_balance": 5168.45,
   "holdings_value": 101352.55,
   "net_trading_profit": 0.0,
   "net_trading_return_pct": 0.0,
@@ -13,7 +13,7 @@
       "ticker": "DANHOS13.MX",
       "shares": 936.7508355717631,
       "buy_price": 27.989999771118164,
-      "last_price": 29.18000030517578,
+      "last_price": 29.610000610351562,
       "target_weight": 0.25,
       "dividend_rate": 1.8,
       "last_dividend": 0.45,
@@ -24,7 +24,7 @@
       "ticker": "FUNO11.MX",
       "shares": 763.7389868863797,
       "buy_price": 30.030000686645508,
-      "last_price": 36.4900016784668,
+      "last_price": 36.84000015258789,
       "target_weight": 0.25,
       "dividend_rate": 2.47,
       "last_dividend": 0.62,
@@ -35,7 +35,7 @@
       "ticker": "FIHO12.MX",
       "shares": 3521.3539080195114,
       "buy_price": 7.679999828338623,
-      "last_price": 7.900000095367432,
+      "last_price": 7.889999866485596,
       "target_weight": 0.25,
       "dividend_rate": 0.62,
       "last_dividend": 0.1555,
@@ -46,7 +46,7 @@
       "ticker": "FMTY14.MX",
       "shares": 1587.030333827092,
       "buy_price": 15.40999984741211,
-      "last_price": 16.959999084472656,
+      "last_price": 17.110000610351562,
       "target_weight": 0.25,
       "dividend_rate": 1.14,
       "last_dividend": 0.070812,
@@ -54,6 +54,6 @@
       "payment_date": "N/A"
     }
   ],
-  "last_updated": "2026-12-22 20:42:54",
+  "last_updated": "2026-12-23 20:09:22",
   "last_rebalance_date": "2026-11-03"
 }

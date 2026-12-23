@@ -165,4 +165,6 @@
 | 2026-10-16 | TQQQ | BUY | 172.2275 | $1266.89 | $-218,826.77 | Market | FILLED | Purchased 172.2275 shares of TQQQ at $1,266.89 MXN (Fee: $632.76 MXN). |
 | 2026-12-22 | TQQQ | SELL | 172.2275 | $1031.86 | $+177,199.06 | Market | FILLED | Sold all 172.2275 shares of TQQQ at $1,031.86 MXN (Fee: $515.37 MXN). |
 | 2026-12-22 | BONDIA | INTEREST | 1.0000 | $0.23 | $+0.23 | Market | FILLED | Yield on cash for 0.0073 days. |
+| 2026-12-23 | BONDIA | INTEREST | 1.0000 | $30.94 | $+30.94 | Market | FILLED | Yield on cash for 0.9767 days. |
+| 2026-12-23 | TQQQ | BUY | 166.8956 | $1058.85 | $-177,230.23 | Market | FILLED | Purchased 166.8956 shares of TQQQ at $1,058.85 MXN (Fee: $512.48 MXN). |
 ---
