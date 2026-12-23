@@ -1310,6 +1310,13 @@
 | 2026-12-23 | AMZN | BUY-REJECTED | 75 | 272.62 | +20,446.50 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
 | 2026-12-23 | TSLA | BUY-REJECTED | 52 | 393.19 | +20,445.88 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
 | 2026-12-23 | AVGO | BUY-REJECTED | 51 | 397.70 | +20,282.70 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
+| 2026-12-23 | NVDA | SELL-REJECTED | 94 | 139.74 | +13,136.03 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-23 | META | SELL-REJECTED | 32 | 730.58 | +23,378.56 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-23 | AMD | SELL-REJECTED | 31 | 481.19 | +14,916.89 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Exit/Bearish Signal |
+| 2026-12-23 | MSFT | BUY-REJECTED | 14 | 459.15 | +6,428.11 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
+| 2026-12-23 | AMZN | BUY-REJECTED | 75 | 272.56 | +20,442.00 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
+| 2026-12-23 | TSLA | BUY-REJECTED | 52 | 393.14 | +20,443.28 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
+| 2026-12-23 | AVGO | BUY-REJECTED | 51 | 398.15 | +20,305.65 | Market | FILLED | Alpaca submit_error: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders | Isolated US Stock Momentum strategy: Buy Rebalance to 25.0% |
 ---
 
 
@@ -1317,7 +1324,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial Starting Capital**: $82,707.97 USD
+* **Initial Starting Capital**: $82,771.14 USD
 * **Total Deployed Capital**: $73,707.89 USD (-64.0% invested)
 * **Unallocated Cash Reserves**: $-192,750.91 USD (167.4% cash)
 * **Current Portfolio Market Value**: $-115,171.10 USD (including cash)

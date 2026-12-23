@@ -1,6 +1,6 @@
 # Strategy 18: Efficient Frontier Allocation Execution Report
-**Execution Date:** 2026-12-23 20:09:47 | **Strategy Version:** Live V1
-* **Total Portfolio NAV:** $295,770.96 USD
+**Execution Date:** 2026-12-23 20:29:21 | **Strategy Version:** Live V1
+* **Total Portfolio NAV:** $295,800.62 USD
 * **Inception Date:** 2026-08-05 (140 calendar days elapsed)
 * **Virtual Capital Base:** $100,000.00 USD
 * **USD/MXN Rate:** 17.4300
@@ -8,7 +8,7 @@
 ## 1. Portfolio Performance Summary
 | Metric | Realized (live) |
 | :--- | ---: |
-| Return since inception | +195.77% |
+| Return since inception | +195.80% |
 | Sharpe (Rf 6.53%) | +4.68 |
 | Realized Volatility (Ann.) | 74.47% |
 | Max drawdown | -2.20% |
@@ -17,17 +17,17 @@
 | Sleeve | Target weight | Current weight | TR since inception | Last mark date |
 | :--- | ---: | ---: | ---: | :--- |
 | S1 Alpha Growth (S1) | 4.5% | 4.5% | -3.54% | 2026-11-12 |
-| S2 MACD Systematic (S2) | 4.2% | 4.2% | +9.54% | 2026-12-22 |
+| S2 MACD Systematic (S2) | 4.2% | 4.2% | +9.44% | 2026-12-23 |
 | S4 US DCF Value-Growth (S4) | 3.9% | 3.9% | -0.08% | 2026-12-23 |
 | S5 Alternatives (S5) | 25.0% | 24.9% | +1188.69% | 2026-11-12 |
 | S6 High-Beta Momentum (S6) | 11.7% | 11.6% | -0.90% | 2026-11-12 |
-| S8 Dividend Quality (S8) | 9.4% | 9.3% | +14.19% | 2026-12-22 |
-| S9 AI Regime Stat-Arb (S9) | 7.4% | 7.6% | -8.91% | 2026-12-22 |
-| S12 VTTL Trend+Vol (S12) | 4.7% | 4.7% | -6.98% | 2026-12-22 |
-| S13 CARA Cross-Asset (S13) | 5.2% | 5.2% | +4.43% | 2026-12-22 |
-| S14 HEDGE Aggregator (S14) | 6.4% | 6.5% | +16.65% | 2026-12-22 |
-| S15 TRACK Tracker (S15) | 6.6% | 6.7% | +16.65% | 2026-12-22 |
-| S17 FIBRAs Dynamic (S17) | 11.0% | 10.9% | -1.13% | 2026-12-22 |
+| S8 Dividend Quality (S8) | 9.4% | 9.3% | +14.29% | 2026-12-23 |
+| S9 AI Regime Stat-Arb (S9) | 7.4% | 7.6% | -8.89% | 2026-12-23 |
+| S12 VTTL Trend+Vol (S12) | 4.7% | 4.7% | -6.97% | 2026-12-23 |
+| S13 CARA Cross-Asset (S13) | 5.2% | 5.2% | +4.31% | 2026-12-23 |
+| S14 HEDGE Aggregator (S14) | 6.4% | 6.5% | +16.74% | 2026-12-23 |
+| S15 TRACK Tracker (S15) | 6.6% | 6.7% | +16.74% | 2026-12-23 |
+| S17 FIBRAs Dynamic (S17) | 11.0% | 10.9% | -1.13% | 2026-12-23 |
 
 ## 3. Rebalances
 | Date | NAV | Max weight drift |

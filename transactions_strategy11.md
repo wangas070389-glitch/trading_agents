@@ -543,4 +543,6 @@
 | 2026-12-22 | BONDIA | INTEREST | 1.0000 | $0.2881 | $0.00 | $0.29 | Accrued interest on sweep balance |
 | 2026-12-23 | BONDIA | INTEREST | 1.0000 | $38.4366 | $0.00 | $38.44 | Accrued interest on sweep balance |
 | 2026-12-23 | TQQQ | BUY_TQQQ | 187.1729 | $1058.6259 | $0.00 | $-198,146.11 | Direct asset trend breakout entry |
+| 2026-12-23 | BONDIA | INTEREST | 1.0000 | $0.0542 | $0.00 | $0.05 | Accrued interest on sweep balance |
+| 2026-12-23 | TQQQ | SETTLE_LONG_CCI_ZERO | 187.1729 | $1060.4232 | $0.00 | $198,482.52 | Direct CCI returned to zero line |
 ---
