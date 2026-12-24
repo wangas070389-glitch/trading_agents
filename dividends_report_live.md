@@ -1,9 +1,9 @@
 # Strategy 8: Dividend Quality & Yield Execution Report
-**Execution Date:** 2026-12-24 20:11:53 | **Strategy Version:** Live V1
+**Execution Date:** 2026-12-24 20:28:52 | **Strategy Version:** Live V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $243,913.77 MXN
-* **Total Cash Balance:** $47,906.25 MXN (Parked in Bondia Compound at 6.53% APR)
+* **Total Portfolio NAV:** $243,896.58 MXN
+* **Total Cash Balance:** $47,906.35 MXN (Parked in Bondia Compound at 6.53% APR)
 * **Equity Exposure:** 80.4%
 * **Days Since Last Rebalance:** 51 days
 
@@ -13,10 +13,10 @@
 | **BBAJIOO.MX** | 833.01 | $56.53 | $54.86 | $45,698.75 | $4.71 MXN/sh (Annual: $3,923.46 MXN) | Ex: 2026-09-03 / Pay: N/A | 20.0% |
 | **AC.MX** | 210.60 | $193.35 | $251.86 | $53,040.92 | $8.78 MXN/sh (Annual: $1,849.04 MXN) | Ex: 2026-10-27 / Pay: N/A | 20.0% |
 | **FUNO11.MX** | 1327.21 | $30.68 | $36.37 | $48,270.74 | $2.61 MXN/sh (Annual: $3,464.03 MXN) | Ex: 2026-11-06 / Pay: N/A | 20.0% |
-| **SPG** | 11.05 | $4178.81 | $4435.95 | $48,997.11 | $9.20 USD/sh (Annual: $2,015.80 MXN) | Ex: 2026-12-10 / Pay: 2026-12-31 | 20.0% |
+| **SPG** | 11.05 | $4178.81 | $4434.38 | $48,979.82 | $9.20 USD/sh (Annual: $2,015.09 MXN) | Ex: 2026-12-10 / Pay: 2026-12-31 | 20.0% |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash accrued interest of $8.5875 MXN over 0.9884 days.
+* **[INTEREST ACCRUED]** Cash accrued interest of $0.1025 MXN over 0.0118 days.
 * No actions required today. Portfolio matches target weights and cash remains compounding.
 
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
@@ -48,5 +48,5 @@
 | **T** | BUY / HOLD | 4.88% | 59.4% | 59.4% | $24.44 > SMA $23.83 | Passed all quality checks. Score: 0.0000 |
 | **TGT** | BUY / HOLD | 2.84% | 42.6% | 42.6% | $157.95 > SMA $142.40 | Passed all quality checks. Score: 0.0000 |
 | **VZ** | SELL / AVOID | 5.84% | 71.8% | 71.8% | $51.29 > SMA $46.12 | Debt/Equity (1.82) exceeds 1.5 |
-| **WALMEX.MX** | SELL / AVOID | 2.34% | 79.7% | 79.7% | $49.68 <= SMA $50.42 | Yield below 2.5% and Bear trend (Close <= SMA 200) |
+| **WALMEX.MX** | SELL / AVOID | 2.34% | 79.7% | 79.7% | $49.72 <= SMA $50.42 | Yield below 2.5% and Bear trend (Close <= SMA 200) |
 | **XOM** | BUY / HOLD | 2.85% | 42.4% | 42.4% | $160.16 > SMA $156.09 | Passed all quality checks. Score: 0.0000 |

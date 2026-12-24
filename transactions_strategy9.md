@@ -584,4 +584,5 @@
 | 2026-12-23 | SPY | BUY | 10.0000 | $14562.8814 | $422.32 | $-146,051.14 | Bull regime allocation |
 | 2026-12-23 | BONDIA | INTEREST | 1.0000 | $0.0730 | $0.00 | $0.07 | Accrued interest on sweep balance |
 | 2026-12-24 | BONDIA | INTEREST | 1.0000 | $5.2305 | $0.00 | $5.23 | Accrued interest on sweep balance |
+| 2026-12-24 | BONDIA | INTEREST | 1.0000 | $0.0623 | $0.00 | $0.06 | Accrued interest on sweep balance |
 ---
