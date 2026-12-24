@@ -1,7 +1,7 @@
 # Strategy 18: Efficient Frontier Allocation Execution Report
-**Execution Date:** 2026-12-23 20:29:21 | **Strategy Version:** Live V1
+**Execution Date:** 2026-12-24 20:13:03 | **Strategy Version:** Live V1
 * **Total Portfolio NAV:** $295,800.62 USD
-* **Inception Date:** 2026-08-05 (140 calendar days elapsed)
+* **Inception Date:** 2026-08-05 (141 calendar days elapsed)
 * **Virtual Capital Base:** $100,000.00 USD
 * **USD/MXN Rate:** 17.4300
 
@@ -9,8 +9,8 @@
 | Metric | Realized (live) |
 | :--- | ---: |
 | Return since inception | +195.80% |
-| Sharpe (Rf 6.53%) | +4.68 |
-| Realized Volatility (Ann.) | 74.47% |
+| Sharpe (Rf 6.53%) | +4.65 |
+| Realized Volatility (Ann.) | 74.06% |
 | Max drawdown | -2.20% |
 
 ## 2. Current Allocations & Sleeves
@@ -18,7 +18,7 @@
 | :--- | ---: | ---: | ---: | :--- |
 | S1 Alpha Growth (S1) | 4.5% | 4.5% | -3.54% | 2026-11-12 |
 | S2 MACD Systematic (S2) | 4.2% | 4.2% | +9.44% | 2026-12-23 |
-| S4 US DCF Value-Growth (S4) | 3.9% | 3.9% | -0.08% | 2026-12-23 |
+| S4 US DCF Value-Growth (S4) | 3.9% | 3.9% | -0.08% | 2026-12-24 |
 | S5 Alternatives (S5) | 25.0% | 24.9% | +1188.69% | 2026-11-12 |
 | S6 High-Beta Momentum (S6) | 11.7% | 11.6% | -0.90% | 2026-11-12 |
 | S8 Dividend Quality (S8) | 9.4% | 9.3% | +14.29% | 2026-12-23 |

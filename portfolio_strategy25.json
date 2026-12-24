@@ -3,12 +3,21 @@
   "capital_injections": 0.0,
   "total_funded_capital": 199895.99,
   "nav": 198259.4,
-  "total_capital": 199306.72,
-  "cash_balance": 199306.72,
+  "total_capital": 199237.9096,
+  "cash_balance": 163362.7,
   "holdings_value": 0.0,
   "net_trading_profit": -1636.59,
   "net_trading_return_pct": -0.82,
-  "holdings": [],
-  "last_updated": "2026-12-23 20:29:17",
-  "total_portfolio_value_mxn": 199306.72
+  "holdings": [
+    {
+      "ticker": "AMXB.MX",
+      "shares": 1421.3633092442253,
+      "buy_price": 25.239999771118164,
+      "last_price": 25.239999771118164,
+      "peak_price": 25.239999771118164,
+      "trailing_armed": false
+    }
+  ],
+  "last_updated": "2026-12-24 20:12:57",
+  "total_portfolio_value_mxn": 199237.9096
 }
