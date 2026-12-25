@@ -409,4 +409,5 @@
 | 2026-12-24 | AMXB.MX | BUY | 1421.3633 | $25.2400 | $-35,979.25 | Market | FILLED | Golden MACD entry |
 | 2026-12-24 | BONDIA | INTEREST | 1.0000 | $0.3419 | $+0.34 | Market | FILLED | Sweep interest |
 | 2026-12-25 | BONDIA | INTEREST | 1.0000 | $28.6977 | $+28.70 | Market | FILLED | Sweep interest |
+| 2026-12-25 | BONDIA | INTEREST | 1.0000 | $0.4555 | $+0.46 | Market | FILLED | Sweep interest |
 ---

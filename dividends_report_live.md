@@ -1,9 +1,9 @@
 # Strategy 8: Dividend Quality & Yield Execution Report
-**Execution Date:** 2026-12-25 20:03:55 | **Strategy Version:** Live V1
+**Execution Date:** 2026-12-25 20:25:53 | **Strategy Version:** Live V1
 
 ## 1. Portfolio Summary
-* **Total Portfolio NAV:** $243,772.35 MXN
-* **Total Cash Balance:** $47,914.89 MXN (Parked in Bondia Compound at 6.53% APR)
+* **Total Portfolio NAV:** $243,772.48 MXN
+* **Total Cash Balance:** $47,915.02 MXN (Parked in Bondia Compound at 6.53% APR)
 * **Equity Exposure:** 80.3%
 * **Days Since Last Rebalance:** 52 days
 
@@ -16,7 +16,7 @@
 | **SPG** | 11.05 | $4178.81 | $4437.52 | $49,014.40 | $9.20 USD/sh (Annual: $2,016.51 MXN) | Ex: 2026-12-10 / Pay: 2026-12-31 | 20.0% |
 
 ## 3. Today's Execution Logs
-* **[INTEREST ACCRUED]** Cash accrued interest of $8.5391 MXN over 0.9827 days.
+* **[INTEREST ACCRUED]** Cash accrued interest of $0.1326 MXN over 0.0153 days.
 * No actions required today. Portfolio matches target weights and cash remains compounding.
 
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
@@ -41,7 +41,7 @@
 | **MMM** | SELL / AVOID | 1.67% | 45.8% | 45.8% | $186.99 > SMA $164.35 | Yield below 2.5% and Debt/Equity (3.04) exceeds 1.5 |
 | **O** | SELL / AVOID | 5.50% | 222.3% | 222.3% | $59.93 > SMA $59.51 | Payout Ratio (222.3%) out of bounds and FCF Payout (222.3%) exceeds limit |
 | **OMAB.MX** | SELL / AVOID | 5.08% | 85.1% | 85.1% | $247.20 > SMA $226.78 | Payout Ratio (85.1%) out of bounds and FCF Payout (85.1%) exceeds limit |
-| **ORBIA.MX** | SELL / AVOID | 0.00% | 69.8% | 69.8% | $17.19 <= SMA $21.56 | Yield below 2.5% and Non-positive EPS (-1.27) and Debt/Equity (2.13) exceeds 1.5 and Bear trend (Close <= SMA 200) |
+| **ORBIA.MX** | SELL / AVOID | 0.00% | 69.8% | 69.8% | $17.19 <= SMA $21.56 | Yield below 2.5% and Non-positive EPS (-1.23) and Debt/Equity (2.13) exceeds 1.5 and Bear trend (Close <= SMA 200) |
 | **PEP** | SELL / AVOID | 4.17% | 73.0% | 73.0% | $141.93 > SMA $139.45 | Debt/Equity (2.31) exceeds 1.5 |
 | **PG** | SELL / AVOID | 2.47% | 64.6% | 64.6% | $176.49 > SMA $150.48 | Yield below 2.5% |
 | **SPG** | BUY / HOLD | 4.11% | 64.3% | 64.3% | $223.62 > SMA $208.36 | Passed all quality checks. Score: 0.0000 |
