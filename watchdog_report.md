@@ -1,40 +1,40 @@
-# Watchdog Report - 2026-12-24 20:29:55
+# Watchdog Report - 2026-12-25 20:04:50
 
-**CRITICAL: 0 | WARNING: 17**
+**CRITICAL: 0 | WARNING: 18**
 
 | Nivel | Estrategia | Check | Detalle |
 | :--- | :--- | :--- | :--- |
-| [ OK ] | core | - | NAV $108,515.29 | sin anomalias |
+| [ OK ] | core | - | NAV $108,433.22 | sin anomalias |
 | [WARN] | alternatives | W5 | [INACTIVE STRATEGY] DD live -84.5% excede 1.25x el MaxDD del backtest (-7.1%): fuera de distribucion validada |
-| [ OK ] | dividends | - | NAV $243,896.58 | sin anomalias |
+| [ OK ] | dividends | - | NAV $243,772.35 | sin anomalias |
 | [ OK ] | high_beta | - | NAV $106,581.75 | sin anomalias |
-| [ OK ] | macd | - | NAV $131,335.83 | sin anomalias |
+| [ OK ] | macd | - | NAV $131,311.23 | sin anomalias |
 | [ OK ] | multi_strategy | - | NAV $0.00 | sin anomalias |
-| [WARN] | s1_v2 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-11-13 00:00:00 (29 dias habiles): cron muerto o script crasheando |
-| [WARN] | s3_v2 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-11-13 00:00:00 (29 dias habiles): cron muerto o script crasheando |
-| [WARN] | s3_v2 | W2 | [INACTIVE STRATEGY] 29 dias habiles vivos y CERO trades (solo interes): logica de entrada muerta? |
-| [WARN] | s5_v2 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-11-13 00:00:00 (29 dias habiles): cron muerto o script crasheando |
-| [WARN] | s5_v2 | W2 | [INACTIVE STRATEGY] 29 dias habiles vivos y CERO trades (solo interes): logica de entrada muerta? |
-| [ OK ] | shadow_frontier | - | NAV $299,184.20 | sin anomalias |
-| [ OK ] | strategy10 | - | NAV $216,742.49 | sin anomalias |
-| [ OK ] | strategy11 | - | NAV $220,538.23 | sin anomalias |
-| [ OK ] | strategy12 | - | NAV $200,476.36 | sin anomalias |
-| [ OK ] | strategy13 | - | NAV $222,203.89 | sin anomalias |
-| [ OK ] | strategy14 | - | NAV $248,796.81 | sin anomalias |
-| [ OK ] | strategy15 | - | NAV $248,789.23 | sin anomalias |
-| [ OK ] | strategy16 | - | NAV $218,334.73 | sin anomalias |
+| [WARN] | s1_v2 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-11-13 00:00:00 (30 dias habiles): cron muerto o script crasheando |
+| [WARN] | s3_v2 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-11-13 00:00:00 (30 dias habiles): cron muerto o script crasheando |
+| [WARN] | s3_v2 | W2 | [INACTIVE STRATEGY] 30 dias habiles vivos y CERO trades (solo interes): logica de entrada muerta? |
+| [WARN] | s5_v2 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-11-13 00:00:00 (30 dias habiles): cron muerto o script crasheando |
+| [WARN] | s5_v2 | W2 | [INACTIVE STRATEGY] 30 dias habiles vivos y CERO trades (solo interes): logica de entrada muerta? |
+| [ OK ] | shadow_frontier | - | NAV $299,175.28 | sin anomalias |
+| [WARN] | strategy10 | W1 | [INACTIVE STRATEGY] Sin actualizar desde 2026-12-23 20:28:58 (2 dias habiles): cron muerto o script crasheando |
+| [ OK ] | strategy11 | - | NAV $220,576.97 | sin anomalias |
+| [ OK ] | strategy12 | - | NAV $200,511.58 | sin anomalias |
+| [ OK ] | strategy13 | - | NAV $222,303.26 | sin anomalias |
+| [ OK ] | strategy14 | - | NAV $248,892.53 | sin anomalias |
+| [ OK ] | strategy15 | - | NAV $248,884.95 | sin anomalias |
+| [ OK ] | strategy16 | - | NAV $218,373.08 | sin anomalias |
 | [ OK ] | strategy17 | - | NAV $105,000.00 | sin anomalias |
 | [ OK ] | strategy18 | - | NAV $295,924.03 | sin anomalias |
-| [ OK ] | strategy19 | - | NAV $137,721.20 | sin anomalias |
-| [ OK ] | strategy20 | - | NAV $179,324.91 | sin anomalias |
-| [ OK ] | strategy21 | - | NAV $102,802.58 | sin anomalias |
+| [ OK ] | strategy19 | - | NAV $137,745.39 | sin anomalias |
+| [ OK ] | strategy20 | - | NAV $179,356.41 | sin anomalias |
+| [ OK ] | strategy21 | - | NAV $102,839.07 | sin anomalias |
 | [ OK ] | strategy22 | - | NAV $202,472.30 | sin anomalias |
-| [ OK ] | strategy23 | - | NAV $180,336.87 | sin anomalias |
-| [ OK ] | strategy24 | - | NAV $135,852.83 | sin anomalias |
-| [ OK ] | strategy25 | - | NAV $199,238.25 | sin anomalias |
-| [WARN] | strategy27 | W2 | [INACTIVE STRATEGY] 126 dias habiles vivos y CERO trades (solo interes): logica de entrada muerta? |
-| [ OK ] | strategy29 | - | NAV $207,854.91 | sin anomalias |
-| [ OK ] | strategy30 | - | NAV $96,376.16 | sin anomalias |
+| [ OK ] | strategy23 | - | NAV $180,464.19 | sin anomalias |
+| [ OK ] | strategy24 | - | NAV $135,876.69 | sin anomalias |
+| [ OK ] | strategy25 | - | NAV $199,281.16 | sin anomalias |
+| [WARN] | strategy27 | W2 | [INACTIVE STRATEGY] 127 dias habiles vivos y CERO trades (solo interes): logica de entrada muerta? |
+| [ OK ] | strategy29 | - | NAV $207,891.42 | sin anomalias |
+| [ OK ] | strategy30 | - | NAV $96,383.58 | sin anomalias |
 | [ OK ] | strategy31 | - | NAV $182,122.11 | sin anomalias |
 | [WARN] | strategy9 | W5 | [INACTIVE STRATEGY] DD live -19.3% excede 1.25x el MaxDD del backtest (-6.0%): fuera de distribucion validada |
 | [ OK ] | us_dcs | - | NAV $108,320.17 | sin anomalias |

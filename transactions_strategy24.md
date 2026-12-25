@@ -123,4 +123,5 @@
 | 2026-12-23 | TQQQ | SELL | 128.4348 | $1060.64 | $+135,828.54 | Market | FILLED | Sold all 128.4348 shares of TQQQ at $1,060.64 MXN (Fee: $395.05 MXN). |
 | 2026-12-24 | BONDIA | INTEREST | 1.0000 | $24.01 | $+24.01 | Market | FILLED | Yield on cash for 0.9887 days. |
 | 2026-12-24 | BONDIA | INTEREST | 1.0000 | $0.28 | $+0.28 | Market | FILLED | Yield on cash for 0.0117 days. |
+| 2026-12-25 | BONDIA | INTEREST | 1.0000 | $23.86 | $+23.86 | Market | FILLED | Yield on cash for 0.9826 days. |
 ---

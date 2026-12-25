@@ -419,4 +419,5 @@
 | 2026-12-24 | CASH_SWEEP | INTEREST | 1.0000 | $9.5744 | $+9.57 | Market | FILLED | USD Sweep interest |
 | 2026-12-24 | AAPL | BUY | 50.1239 | $345.6700 | $-17,328.08 | Market | FILLED | Golden MACD US entry |
 | 2026-12-24 | CASH_SWEEP | INTEREST | 1.0000 | $0.0884 | $+0.09 | Market | FILLED | USD Sweep interest |
+| 2026-12-25 | CASH_SWEEP | INTEREST | 1.0000 | $7.4190 | $+7.42 | Market | FILLED | USD Sweep interest |
 ---
