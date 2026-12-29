@@ -589,4 +589,5 @@
 | 2026-12-25 | BONDIA | INTEREST | 1.0000 | $0.0820 | $0.00 | $0.08 | Accrued interest on sweep balance |
 | 2026-12-29 | BONDIA | INTEREST | 1.0000 | $21.4043 | $0.00 | $21.40 | Accrued interest on sweep balance |
 | 2026-12-29 | SPY | SELL | 10.0000 | $14647.3551 | $424.77 | $146,048.78 | Regime shifted out of Bull mode |
+| 2026-12-29 | BONDIA | INTEREST | 1.0000 | $0.3700 | $0.00 | $0.37 | Accrued interest on sweep balance |
 ---
