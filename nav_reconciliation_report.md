@@ -4,16 +4,16 @@ Audit-only: no portfolio JSON was changed. `Cash delta` is the sum recorded by e
 
 | Strategy | Ledger rows | Ledger positions | Portfolio positions | Position status | Cash delta |
 | :--- | ---: | ---: | ---: | :--- | ---: |
-| S2 1d MACD Systematic | 565 | 7 | 7 | VERIFIED | 28,257.57 MXN |
+| S2 1d MACD Systematic | 566 | 7 | 7 | VERIFIED | 28,292.97 MXN |
 | ↳ cash/evidence |  |  |  | ; cash discrepancy -0.04 |  |
 | ↳ notes |  |  |  | Line 300: FILLED row carries an 'execution failed' note (META BUY); counted as executed; Line 438: FILLED row carries an 'execution failed' note (META SELL); counted as executed |  |
 | S4 US DCF Value-Growth | 9 | 1 | 0 | MISMATCH | -18,461.24 USD |
 | ↳ difference |  |  |  | AVGO: ledger 65, portfolio 0 |  |
 | ↳ cash/evidence |  |  |  | Line 14: funding sign contradicts action; cash discrepancy 27459.96 |  |
-| S8 Dividend Quality | 505 | 4 | 4 | VERIFIED | -152,084.98 MXN |
-| S12 VTTL Trend+Vol | 483 | 1 | 0 | VERIFIED | 512.26 MXN |
+| S8 Dividend Quality | 506 | 4 | 4 | VERIFIED | -152,049.83 MXN |
+| S12 VTTL Trend+Vol | 484 | 1 | 0 | VERIFIED | 657.22 MXN |
 | ↳ cash/evidence |  |  |  | ; cash discrepancy -0.12 |  |
-| S14 HEDGE Aggregator | 967 | 1 | 1 | VERIFIED | -85,339.20 MXN |
+| S14 HEDGE Aggregator | 971 | 1 | 1 | VERIFIED | -78,157.93 MXN |
 | ↳ notes |  |  |  | Currency-specific balances: cash is split MXN/USD and is not single-currency verified |  |
-| S15 TRACK Tracker | 967 | 1 | 1 | VERIFIED | -85,347.77 MXN |
+| S15 TRACK Tracker | 971 | 1 | 1 | VERIFIED | -78,156.83 MXN |
 | ↳ notes |  |  |  | Currency-specific balances: cash is split MXN/USD and is not single-currency verified |  |

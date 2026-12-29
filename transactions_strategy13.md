@@ -553,4 +553,8 @@
 | 2026-12-25 | USD-MMF | INTEREST | 1.0000 | $0.4895 | USD sweep |
 | 2026-12-25 | BONDIA | INTEREST | 1.0000 | $0.3933 | MXN sweep |
 | 2026-12-25 | USD-MMF | INTEREST | 1.0000 | $0.0077 | USD sweep |
+| 2026-12-29 | BONDIA | INTEREST | 1.0000 | $102.6950 | MXN sweep |
+| 2026-12-29 | USD-MMF | INTEREST | 1.0000 | $2.0149 | USD sweep |
+| 2026-12-29 | TQQQ | BUY | 25.1253 | $1054.6970 | Score 2 -> w=0.119 |
+| 2026-12-29 | USDMXN | SELL_USD | 4046.2630 | $19.8962 | Hedge riesgo-off OFF |
 ---

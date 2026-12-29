@@ -3,8 +3,8 @@
   "capital_injections": 0.0,
   "total_funded_capital": 100000.16,
   "nav": 102106.04,
-  "total_capital": 96383.70459385161,
-  "cash_balance": 61292.42,
+  "total_capital": 96286.20929617423,
+  "cash_balance": 61322.96,
   "holdings_value": 56333.75,
   "net_trading_profit": 2105.88,
   "net_trading_return_pct": 2.11,
@@ -13,7 +13,7 @@
       "ticker": "AAPL",
       "shares": 50.123938701355904,
       "buy_price": 345.6700134277344,
-      "last_price": 345.6700134277344,
+      "last_price": 343.3999938964844,
       "peak_price": 345.6700134277344,
       "trailing_armed": false
     },
@@ -21,10 +21,10 @@
       "ticker": "AMZN",
       "shares": 64.78590344441656,
       "buy_price": 266.1300048828125,
-      "last_price": 274.2099914550781,
+      "last_price": 273.989990234375,
       "peak_price": 274.2099914550781,
       "trailing_armed": false
     }
   ],
-  "last_updated": "2026-12-25 20:27:15"
+  "last_updated": "2026-12-29 21:30:07"
 }

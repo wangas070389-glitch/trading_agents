@@ -125,4 +125,6 @@
 | 2026-12-24 | BONDIA | INTEREST | 1.0000 | $0.28 | $+0.28 | Market | FILLED | Yield on cash for 0.0117 days. |
 | 2026-12-25 | BONDIA | INTEREST | 1.0000 | $23.86 | $+23.86 | Market | FILLED | Yield on cash for 0.9826 days. |
 | 2026-12-25 | BONDIA | INTEREST | 1.0000 | $0.38 | $+0.38 | Market | FILLED | Yield on cash for 0.0156 days. |
+| 2026-12-29 | BONDIA | INTEREST | 1.0000 | $98.23 | $+98.23 | Market | FILLED | Yield on cash for 4.0437 days. |
+| 2026-12-29 | SQQQ | BUY | 174.0162 | $779.13 | $-135,975.30 | Market | FILLED | Purchased 174.0162 shares of SQQQ at $779.13 MXN (Fee: $393.19 MXN). |
 ---
