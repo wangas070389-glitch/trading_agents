@@ -3,7 +3,7 @@
   "capital_injections": 2000.0,
   "total_funded_capital": 202000.0,
   "nav": 203736.04,
-  "total_capital": 248502.26,
+  "total_capital": 248410.85,
   "cash_balance": 166687.19,
   "holdings_value": 37048.85,
   "net_trading_profit": 1736.04,
@@ -12,21 +12,21 @@
     {
       "ticker": "TQQQ",
       "side": "long",
-      "shares": 27.08962474484922,
+      "shares": 22.945268224648668,
       "buy_price": 1281.131044248963,
-      "last_price": 1040.6458906880798
+      "last_price": 1037.5348610620422
     }
   ],
-  "last_updated": "2026-12-30 20:54:04",
-  "cash_balance_mxn": 183185.66,
-  "cash_balance_usd": 1853.8938,
+  "last_updated": "2026-12-30 21:05:16",
+  "cash_balance_mxn": 187485.82,
+  "cash_balance_usd": 1853.8956,
   "expert_G": {
-    "CASH_MXN": 0.020986566738829107,
-    "QQQ_BH": 0.0011071970404653757,
-    "VTTL": 0.001682728238509588,
-    "CARA": 0.05082474182239297,
-    "TSMOM": 0.03237827784372299,
-    "CASH_USD": 0.1451942627624701
+    "CASH_MXN": 0.02124566015535786,
+    "QQQ_BH": -0.00427340245960421,
+    "VTTL": 0.0019418216550383426,
+    "CARA": 0.04903448233783954,
+    "TSMOM": 0.028534456984651013,
+    "CASH_USD": 0.1519120550412571
   },
-  "last_signal_date": "2026-12-29"
+  "last_signal_date": "2026-12-30"
 }

@@ -1,11 +1,11 @@
 # Strategy 30 Live Status Report
 
-**Last Run:** 2026-12-30 20:54:35
-**Total Capital:** $96,016.34 USD
-**Cash Balance:** $78,386.80 USD
+**Last Run:** 2026-12-30 21:05:45
+**Total Capital:** $95,998.27 USD
+**Cash Balance:** $78,386.87 USD
 
 ## Current Holdings
 
 | Ticker | Shares | Buy Price | Current Price | Return | Peak Price |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| AMZN | 64.7859 | $266.13 | $272.12 | +2.25% | $274.21 |
+| AMZN | 64.7859 | $266.13 | $271.84 | +2.15% | $274.21 |

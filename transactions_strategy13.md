@@ -559,4 +559,6 @@
 | 2026-12-29 | USDMXN | SELL_USD | 4046.2630 | $19.8962 | Hedge riesgo-off OFF |
 | 2026-12-29 | BONDIA | INTEREST | 1.0000 | $0.4136 | MXN sweep |
 | 2026-12-30 | BONDIA | INTEREST | 1.0000 | $33.7846 | MXN sweep |
+| 2026-12-30 | BONDIA | INTEREST | 1.0000 | $0.2724 | MXN sweep |
+| 2026-12-30 | TQQQ | SELL | 25.1253 | $1037.5919 | Score 1 -> w=0.000 |
 ---

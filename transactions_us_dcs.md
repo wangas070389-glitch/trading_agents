@@ -19,7 +19,7 @@
 
 ## Portfolio Capital Reconciliation
 
-* **Initial + Inflow Capital**: $80,198.40 USD
+* **Initial + Inflow Capital**: $79,783.55 USD
 * **Total Deployed Capital**: $0.00 USD (0.0% invested)
 * **Unallocated Cash Reserves**: $108,320.17 USD (100.0% cash)
 * **Current Portfolio Market Value**: $108,320.17 USD (including cash)
