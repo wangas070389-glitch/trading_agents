@@ -262,4 +262,5 @@
 | 2026-12-22 | BONDIA | INTEREST | 1.0000 | $0.2835 | $0.00 | $0.28 | Accrued interest on sweep balance |
 | 2026-12-23 | BONDIA | INTEREST | 1.0000 | $37.8392 | $0.00 | $37.84 | Accrued interest on sweep balance |
 | 2026-12-23 | BONDIA | INTEREST | 1.0000 | $0.5336 | $0.00 | $0.53 | Accrued interest on sweep balance |
+| 2026-12-30 | BONDIA | INTEREST | 1.0000 | $271.9185 | $0.00 | $271.92 | Accrued interest on sweep balance |
 ---

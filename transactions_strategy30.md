@@ -423,4 +423,6 @@
 | 2026-12-25 | CASH_SWEEP | INTEREST | 1.0000 | $0.1179 | $+0.12 | Market | FILLED | USD Sweep interest |
 | 2026-12-29 | CASH_SWEEP | INTEREST | 1.0000 | $30.5354 | $+30.54 | Market | FILLED | USD Sweep interest |
 | 2026-12-29 | CASH_SWEEP | INTEREST | 1.0000 | $0.0900 | $+0.09 | Market | FILLED | USD Sweep interest |
+| 2026-12-30 | CASH_SWEEP | INTEREST | 1.0000 | $7.2788 | $+7.28 | Market | FILLED | USD Sweep interest |
+| 2026-12-30 | AAPL | SELL | 50.1239 | $340.3200 | $+17,056.47 | Market | FILLED | MACD crossover or Trend break exit |
 ---
