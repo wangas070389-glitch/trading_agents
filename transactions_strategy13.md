@@ -561,4 +561,6 @@
 | 2026-12-30 | BONDIA | INTEREST | 1.0000 | $33.7846 | MXN sweep |
 | 2026-12-30 | BONDIA | INTEREST | 1.0000 | $0.2724 | MXN sweep |
 | 2026-12-30 | TQQQ | SELL | 25.1253 | $1037.5919 | Score 1 -> w=0.000 |
+| 2026-12-31 | BONDIA | INTEREST | 1.0000 | $39.6493 | MXN sweep |
+| 2026-12-31 | TQQQ | BUY | 26.7194 | $1002.3563 | Score 2 -> w=0.120 |
 ---

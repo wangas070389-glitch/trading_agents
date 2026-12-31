@@ -1,5 +1,5 @@
 # Isolated High-Beta Value-Momentum Execution Report
-**Execution Date:** 2026-12-30 | **Strategy Version:** Upgraded High-Beta V1
+**Execution Date:** 2026-12-31 | **Strategy Version:** Upgraded High-Beta V1
 
 ## 1. Portfolio Summary
 * **Total Portfolio NAV:** $106,634.28 USD
@@ -17,15 +17,15 @@
 ## 4. Asset Evaluation Diagnostics (Signals Checked)
 | Ticker | Signal | Price | Beta | DCS MOS | MACD Status | SMA 100 Status | Evaluation Reason |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **AAPL** | AVOID / SELL | $339.98 | 0.58 | -69.7% | MACD: -1.3245 (Sig: -1.9039) | BULL | Low DCS margin of safety (-69.7% < 15%) |
-| **AMD** | AVOID / SELL | $473.05 | 3.25 | -92.7% | MACD: 2.2876 (Sig: -2.6734) | BEAR | Low DCS margin of safety (-92.7% < 15%) and Bear trend (Close <= SMA 100) |
-| **AMZN** | AVOID / SELL | $271.84 | 1.22 | -76.3% | MACD: 4.5734 (Sig: 2.8724) | BULL | Low DCS margin of safety (-76.3% < 15%) |
-| **AVGO** | WATCH | $393.69 | 1.95 | 138.3% | MACD: 18.8516 (Sig: 14.8980) | BULL | Bull trend and healthy DCS (138.3%), but waiting for MACD Cross |
-| **COST** | AVOID / SELL | $1,053.83 | -0.10 | -66.8% | MACD: 0.2068 (Sig: 1.0452) | BULL | Low DCS margin of safety (-66.8% < 15%) |
-| **GOOGL** | AVOID / SELL | $282.05 | 1.26 | -64.1% | MACD: -0.6890 (Sig: -2.4854) | BEAR | Low DCS margin of safety (-64.1% < 15%) and Bear trend (Close <= SMA 100) |
-| **JPM** | AVOID / SELL | $308.26 | 0.77 | -29.9% | MACD: -3.7973 (Sig: -5.7034) | BEAR | Low DCS margin of safety (-29.9% < 15%) and Bear trend (Close <= SMA 100) |
-| **META** | AVOID / SELL | $705.19 | 1.34 | -50.3% | MACD: 23.3886 (Sig: 20.4567) | BULL | Low DCS margin of safety (-50.3% < 15%) |
-| **MSFT** | AVOID / SELL | $462.17 | 0.97 | -63.3% | MACD: -7.5706 (Sig: -12.2298) | BEAR | Low DCS margin of safety (-63.3% < 15%) and Bear trend (Close <= SMA 100) |
-| **NFLX** | AVOID / SELL | $62.28 | 0.43 | 457.7% | MACD: 0.5573 (Sig: 0.1113) | BEAR | Bear trend (Close <= SMA 100) |
-| **NVDA** | AVOID / SELL | $136.67 | 2.50 | -75.7% | MACD: -5.6614 (Sig: -8.6076) | BEAR | Low DCS margin of safety (-75.7% < 15%) and Bear trend (Close <= SMA 100) |
-| **TSLA** | AVOID / SELL | $387.54 | 1.97 | -85.4% | MACD: 1.5433 (Sig: 0.0805) | BULL | Low DCS margin of safety (-85.4% < 15%) |
+| **AAPL** | AVOID / SELL | $337.33 | 0.59 | -70.0% | MACD: -1.5422 (Sig: -1.8316) | BULL | Low DCS margin of safety (-70.0% < 15%) |
+| **AMD** | AVOID / SELL | $466.37 | 3.25 | -92.7% | MACD: 1.5531 (Sig: -1.8281) | BEAR | Low DCS margin of safety (-92.7% < 15%) and Bear trend (Close <= SMA 100) |
+| **AMZN** | AVOID / SELL | $270.02 | 1.22 | -76.6% | MACD: 4.4119 (Sig: 3.1803) | BULL | Low DCS margin of safety (-76.6% < 15%) |
+| **AVGO** | WATCH | $386.85 | 1.95 | 139.4% | MACD: 17.7417 (Sig: 15.4668) | BULL | Bull trend and healthy DCS (139.4%), but waiting for MACD Cross |
+| **COST** | AVOID / SELL | $1,051.37 | -0.10 | -67.4% | MACD: 0.3247 (Sig: 0.9011) | BULL | Low DCS margin of safety (-67.4% < 15%) |
+| **GOOGL** | AVOID / SELL | $281.25 | 1.25 | -64.6% | MACD: -0.8844 (Sig: -2.1652) | BEAR | Low DCS margin of safety (-64.6% < 15%) and Bear trend (Close <= SMA 100) |
+| **JPM** | AVOID / SELL | $305.30 | 0.77 | -30.5% | MACD: -3.7411 (Sig: -5.3115) | BEAR | Low DCS margin of safety (-30.5% < 15%) and Bear trend (Close <= SMA 100) |
+| **META** | AVOID / SELL | $703.13 | 1.33 | -51.0% | MACD: 21.3862 (Sig: 20.6426) | BULL | Low DCS margin of safety (-51.0% < 15%) |
+| **MSFT** | AVOID / SELL | $457.31 | 0.97 | -63.6% | MACD: -7.0559 (Sig: -11.1950) | BEAR | Low DCS margin of safety (-63.6% < 15%) and Bear trend (Close <= SMA 100) |
+| **NFLX** | AVOID / SELL | $62.34 | 0.43 | 447.2% | MACD: 0.4970 (Sig: 0.1884) | BEAR | Bear trend (Close <= SMA 100) |
+| **NVDA** | AVOID / SELL | $134.85 | 2.49 | -75.7% | MACD: -5.4910 (Sig: -7.9842) | BEAR | Low DCS margin of safety (-75.7% < 15%) and Bear trend (Close <= SMA 100) |
+| **TSLA** | AVOID / SELL | $389.99 | 1.96 | -85.7% | MACD: 1.8550 (Sig: 0.4354) | BULL | Low DCS margin of safety (-85.7% < 15%) |

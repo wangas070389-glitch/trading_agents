@@ -13,12 +13,12 @@
       "ticker": "SQQQ",
       "shares": 174.01623948824917,
       "buy_price": 779.1348225561233,
-      "last_price": 801.9491983232874,
-      "bars_held": 3,
-      "peak_price": 801.9491983232874
+      "last_price": 828.6758628741445,
+      "bars_held": 4,
+      "peak_price": 828.6758628741445
     }
   ],
-  "last_updated": "2026-12-30 21:05:39",
+  "last_updated": "2026-12-31 21:02:30",
   "last_rebalance_date": "2026-12-29",
-  "total_portfolio_value_mxn": 139552.18
+  "total_portfolio_value_mxn": 144203.06
 }
