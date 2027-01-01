@@ -335,4 +335,5 @@
 | 2026-12-31 | BONDIA | INTEREST | 1.00 | $0.01 | $+0.01 | Market | FILLED | Yield on cash for 0.0080 days. |
 | 2027-01-01 | CASH | DEPOSIT | 1.00 | $1000.00 | $+1,000.00 | Market | FILLED | Monthly savings contribution |
 | 2027-01-01 | BONDIA | INTEREST | 1.00 | $1.13 | $+1.13 | Market | FILLED | Yield on cash for 1.0098 days. |
+| 2027-01-01 | BONDIA | INTEREST | 1.00 | $0.01 | $+0.01 | Market | FILLED | Yield on cash for 0.0062 days. |
 ---
