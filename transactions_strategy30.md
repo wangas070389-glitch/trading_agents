@@ -428,4 +428,5 @@
 | 2026-12-30 | CASH_SWEEP | INTEREST | 1.0000 | $0.0750 | $+0.07 | Market | FILLED | USD Sweep interest |
 | 2026-12-31 | CASH_SWEEP | INTEREST | 1.0000 | $9.6365 | $+9.64 | Market | FILLED | USD Sweep interest |
 | 2026-12-31 | CASH_SWEEP | INTEREST | 1.0000 | $0.0761 | $+0.08 | Market | FILLED | USD Sweep interest |
+| 2027-01-01 | CASH_SWEEP | INTEREST | 1.0000 | $9.7537 | $+9.75 | Market | FILLED | USD Sweep interest |
 ---

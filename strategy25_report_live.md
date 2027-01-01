@@ -1,11 +1,11 @@
 # Strategy 25 Live Status Report
 
-**Last Run:** 2026-12-31 21:13:55
-**Total Capital:** $199,500.53 MXN
-**Cash Balance:** $163,568.46 MXN
+**Last Run:** 2027-01-01 21:28:03
+**Total Capital:** $199,558.48 MXN
+**Cash Balance:** $163,597.99 MXN
 
 ## Current Holdings
 
 | Ticker | Shares | Buy Price | Current Price | Return | Peak Price |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| AMXB.MX | 1421.3633 | $25.24 | $25.28 | +0.16% | $25.40 |
+| AMXB.MX | 1421.3633 | $25.24 | $25.30 | +0.24% | $25.40 |

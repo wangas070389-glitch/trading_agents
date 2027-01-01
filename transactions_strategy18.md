@@ -10,4 +10,5 @@
 | 2026-10-01 | PORTFOLIO | REBALANCE | 1.00 | $255,779.47 | $255,779.47 | Rebalance | FILLED | Max drift: 2.63pp |
 | 2026-11-02 | PORTFOLIO | REBALANCE | 1.00 | $276,696.60 | $276,696.60 | Rebalance | FILLED | Max drift: 5.58pp |
 | 2026-12-02 | PORTFOLIO | REBALANCE | 1.00 | $294,316.16 | $294,316.16 | Rebalance | FILLED | Max drift: 4.45pp |
+| 2027-01-01 | PORTFOLIO | REBALANCE | 1.00 | $295,520.76 | $295,520.76 | Rebalance | FILLED | Max drift: 0.22pp |
 ---

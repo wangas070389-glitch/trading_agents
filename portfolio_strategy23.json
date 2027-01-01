@@ -3,13 +3,13 @@
   "capital_injections": 0.0,
   "total_funded_capital": 200002.23,
   "nav": 221515.59,
-  "total_capital": 223077.1984022637,
-  "cash_balance": 175556.06,
+  "total_capital": 223108.892789426,
+  "cash_balance": 175587.75,
   "holdings_value": 221515.59,
   "net_trading_profit": 21513.36,
   "net_trading_return_pct": 10.76,
   "holdings": [],
-  "last_updated": "2026-12-31 21:13:52",
+  "last_updated": "2027-01-01 21:28:00",
   "last_rebalance_date": "2026-12-29",
-  "total_portfolio_value_mxn": 175556.06
+  "total_portfolio_value_mxn": 175587.75
 }
